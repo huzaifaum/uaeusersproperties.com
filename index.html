@@ -4,28 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
     <title>UAE Properties - Buy, Rent & Sell Premium Real Estate in Dubai, Abu Dhabi</title>
-    <!-- SEO Meta Tags -->
     <meta name="description" content="UAE Properties - Find premium apartments, villas, studios for rent and sale in Dubai, Abu Dhabi, Sharjah and all UAE emirates. Best real estate portal.">
     <meta name="keywords" content="UAE properties, Dubai real estate, apartments for rent Dubai, villas for sale Abu Dhabi, property portal UAE, buy property UAE, rent apartment Dubai">
     <meta name="robots" content="index, follow">
     <meta name="author" content="UAE Properties Portal">
-    <meta name="language" content="English">
     <link rel="canonical" href="https://uaeproperties.com">
-    <!-- Open Graph (Facebook, WhatsApp, LinkedIn) -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="UAE Properties - Premium Real Estate Portal">
     <meta property="og:description" content="Find apartments, villas & commercial properties for rent and sale across UAE.">
-    <meta property="og:image" content="https://cdn-icons-png.flaticon.com/512/3176/3176366.png">
     <meta property="og:url" content="https://uaeproperties.com">
     <meta property="og:site_name" content="UAE Properties">
-    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="UAE Properties - Premium Real Estate">
-    <meta name="twitter:description" content="Find premium properties for rent and sale across UAE.">
-    <meta name="twitter:image" content="https://cdn-icons-png.flaticon.com/512/3176/3176366.png">
-    <!-- Schema.org Structured Data -->
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"UAE Properties","description":"Premium real estate portal for UAE properties","url":"https://uaeproperties.com","areaServed":{"@type":"Country","name":"United Arab Emirates"}}</script>
-    <!-- Preload critical resources -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://cdnjs.cloudflare.com">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" media="print" onload="this.media='all'">
@@ -33,14 +24,14 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
     <style>
-        * { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins',sans-serif; }
-        :root {
-            --primary:#c9a227; --primary-dark:#b48a1a;
-            --bg-primary:#0b1423; --bg-secondary:#141f33;
-            --bg-card:#ffffff; --border:#2a3b57;
-            --text-primary:#ffffff; --text-secondary:#fef3c7;
-            --text-muted:#9aa8b9; --danger:#ef4444;
-            --warning:#f59e0b; --success:#10b981; --gold:#fbbf24;
+        *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+        :root{
+            --primary:#c9a227;--primary-dark:#b48a1a;
+            --bg-primary:#0b1423;--bg-secondary:#141f33;
+            --bg-card:#ffffff;--border:#2a3b57;
+            --text-primary:#ffffff;--text-secondary:#fef3c7;
+            --text-muted:#9aa8b9;--danger:#ef4444;
+            --warning:#f59e0b;--success:#10b981;--gold:#fbbf24
         }
         ::-webkit-scrollbar{width:8px;height:8px}
         ::-webkit-scrollbar-track{background:var(--bg-secondary);border-radius:10px}
@@ -124,7 +115,6 @@
         .filter-checkbox input[type="checkbox"]{accent-color:var(--primary);width:18px;height:18px;cursor:pointer}
         .filter-select{width:100%;padding:0.8rem;background:var(--bg-card);border:2px solid var(--border);border-radius:10px;color:#333;margin-bottom:0.5rem;cursor:pointer}
         .filter-select:focus{outline:none;border-color:var(--primary)}
-        .filter-select option{color:#333;background:#fff}
         .price-range{display:flex;gap:0.5rem}
         .price-range input{width:50%;padding:0.8rem;background:var(--bg-card);border:2px solid var(--border);border-radius:10px;color:#333}
         .price-range input:focus{outline:none;border-color:var(--primary)}
@@ -132,28 +122,66 @@
         .radio-label{display:flex;align-items:center;gap:0.5rem;color:var(--text-secondary);cursor:pointer;padding:0.3rem;border-radius:5px;transition:background 0.3s}
         .radio-label:hover{background:rgba(255,255,255,0.1)}
         .radio-label input[type="radio"]{accent-color:var(--primary);width:18px;height:18px;cursor:pointer}
-        .apply-filters-btn{width:100%;padding:1rem;background:var(--primary);color:#000;border:none;border-radius:10px;font-weight:600;cursor:pointer;transition:all 0.3s;margin-top:1rem;display:flex;align-items:center;justify-content:center;gap:0.5rem;position:sticky;bottom:1rem}
+        .apply-filters-btn{width:100%;padding:1rem;background:var(--primary);color:#000;border:none;border-radius:10px;font-weight:600;cursor:pointer;transition:all 0.3s;margin-top:1rem;display:flex;align-items:center;justify-content:center;gap:0.5rem}
         .apply-filters-btn:hover{background:var(--primary-dark);transform:translateY(-2px);box-shadow:0 5px 20px rgba(201,162,39,0.3)}
         .content-area{flex:1;margin-left:320px;padding:2rem}
         @media(max-width:1024px){.content-area{margin-left:0;padding:1rem}}
         .add-area-input{display:flex;gap:0.5rem;margin-top:0.5rem}
         .area-list{max-height:150px;overflow-y:auto;border:2px solid var(--border);border-radius:10px;padding:0.5rem;margin-top:0.5rem}
 
-        /* ===== UPLOAD FORM ===== */
+        /* ===== UPLOAD FORM - FULLY MOBILE RESPONSIVE ===== */
         .upload-form{background:var(--bg-secondary);padding:2rem;border-radius:20px;border:2px solid var(--border);max-width:900px;margin:0 auto}
-        .upload-form h2{color:var(--primary);margin-bottom:2rem;text-align:center}
+        @media(max-width:600px){.upload-form{padding:1rem 0.8rem;border-radius:12px}}
+        .upload-form h2{color:var(--primary);margin-bottom:2rem;text-align:center;font-size:clamp(1.1rem,4vw,1.6rem)}
         .form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
-        .form-group{margin-bottom:1rem}
+        @media(max-width:600px){.form-grid{grid-template-columns:1fr;gap:0.7rem}}
+        .form-group{margin-bottom:0.5rem}
         .form-group.full-width{grid-column:span 2}
-        .form-group label{display:block;margin-bottom:0.5rem;color:var(--text-secondary);font-size:0.9rem}
-        .form-group input,.form-group select,.form-group textarea{width:100%;padding:0.8rem;background:var(--bg-card);border:2px solid var(--border);border-radius:10px;color:#333;font-size:0.9rem}
+        @media(max-width:600px){.form-group.full-width{grid-column:span 1}}
+        .form-group label{display:block;margin-bottom:0.4rem;color:var(--text-secondary);font-size:0.85rem;font-weight:500}
+        .form-group input,.form-group select,.form-group textarea{width:100%;padding:0.75rem;background:var(--bg-card);border:2px solid var(--border);border-radius:10px;color:#333;font-size:0.9rem;transition:border-color 0.3s;font-family:'Poppins',sans-serif}
         .form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--primary)}
         .form-group textarea{height:100px;resize:vertical}
+        @media(max-width:600px){
+            .form-group input,.form-group select,.form-group textarea{padding:0.65rem;font-size:16px}
+            .form-group textarea{height:80px}
+        }
+
+        /* ===== VIDEO UPLOAD SECTION IN FORM ===== */
+        .video-upload-section{grid-column:span 2;background:#1a2a45;border:2px solid var(--border);border-radius:14px;padding:1.2rem;margin-top:0.5rem}
+        @media(max-width:600px){.video-upload-section{grid-column:span 1;padding:0.9rem}}
+        .video-upload-section h3{color:var(--primary);margin-bottom:1rem;font-size:14px;display:flex;align-items:center;gap:8px}
+        .video-tabs{display:flex;gap:8px;margin-bottom:1rem;flex-wrap:wrap}
+        .video-tab-btn{padding:8px 16px;border:2px solid var(--border);border-radius:20px;background:transparent;color:var(--text-muted);cursor:pointer;font-size:12px;font-weight:500;transition:all 0.3s;font-family:'Poppins',sans-serif}
+        .video-tab-btn.active{background:var(--primary);color:#000;border-color:var(--primary)}
+        .video-tab-content{display:none}
+        .video-tab-content.active{display:block}
+        .video-url-input-wrap{display:flex;flex-direction:column;gap:8px}
+        .video-url-input-wrap input{width:100%;padding:0.75rem;background:#fff;border:2px solid var(--border);border-radius:10px;color:#333;font-size:0.9rem}
+        .video-url-input-wrap input:focus{outline:none;border-color:var(--primary)}
+        .video-url-preview{width:100%;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden;margin-top:8px;display:none}
+        .video-url-preview iframe,.video-url-preview video{width:100%;height:100%;border:none}
+        .video-url-preview.show{display:block}
+        .video-preview-btn{padding:8px 20px;background:var(--primary);border:none;border-radius:8px;color:#000;font-weight:600;cursor:pointer;font-size:13px;font-family:'Poppins',sans-serif;align-self:flex-start}
+        /* File upload for video */
+        .video-file-upload{border:2px dashed var(--border);border-radius:12px;padding:1.5rem;text-align:center;cursor:pointer;transition:border-color 0.3s;background:#0b1423}
+        .video-file-upload:hover{border-color:var(--primary)}
+        .video-file-upload input[type="file"]{display:none}
+        .video-file-upload-label{display:flex;flex-direction:column;align-items:center;gap:8px;cursor:pointer;color:var(--text-muted)}
+        .video-file-upload-label i{font-size:36px;color:var(--border)}
+        .video-file-upload-label span{font-size:13px}
+        .video-file-upload-label small{font-size:11px;color:var(--text-muted);opacity:0.7}
+        .video-file-selected{margin-top:8px;padding:8px 12px;background:#0b1423;border-radius:8px;border:1.5px solid var(--success);color:var(--success);font-size:12px;display:none;align-items:center;gap:8px}
+        .video-file-selected.show{display:flex}
+        .video-remove-btn{background:var(--danger);color:#fff;border:none;border-radius:50%;width:20px;height:20px;cursor:pointer;font-size:10px;flex-shrink:0;display:flex;align-items:center;justify-content:center}
+
+        /* ===== IMAGE UPLOAD SECTION ===== */
         .image-upload-section{grid-column:span 2;margin-top:0.5rem}
+        @media(max-width:600px){.image-upload-section{grid-column:span 1}}
         .image-upload-section h3{color:var(--primary);margin-bottom:1rem;font-size:15px;display:flex;align-items:center;gap:8px}
         .image-slots-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-        @media(max-width:768px){.image-slots-grid{grid-template-columns:repeat(2,1fr)}.form-grid{grid-template-columns:1fr}.form-group.full-width{grid-column:span 1}}
-        @media(max-width:480px){.image-slots-grid{grid-template-columns:1fr}}
+        @media(max-width:600px){.image-slots-grid{grid-template-columns:repeat(2,1fr);gap:0.6rem}}
+        @media(max-width:360px){.image-slots-grid{grid-template-columns:1fr}}
         .image-slot{background:#1a2a45;border:2px dashed var(--border);border-radius:12px;overflow:hidden;transition:border-color 0.2s}
         .image-slot:hover{border-color:var(--primary)}
         .image-slot-preview{width:100%;aspect-ratio:4/3;background:#0d1829;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;cursor:pointer}
@@ -170,14 +198,20 @@
         .slot-num{position:absolute;top:8px;left:8px;background:var(--primary);color:#000;font-size:10px;font-weight:700;padding:2px 8px;border-radius:10px;z-index:2}
         .slot-remove{position:absolute;top:8px;right:8px;background:rgba(239,68,68,0.9);color:#fff;border:none;border-radius:50%;width:24px;height:24px;cursor:pointer;font-size:12px;display:none;align-items:center;justify-content:center;z-index:2}
         .slot-remove.visible{display:flex}
-        .btn-upload{width:100%;padding:1rem;background:var(--primary);color:#000;border:none;border-radius:10px;font-weight:600;cursor:pointer;transition:all 0.3s;margin-top:1rem}
+        .btn-upload{width:100%;padding:1rem;background:var(--primary);color:#000;border:none;border-radius:10px;font-weight:600;cursor:pointer;transition:all 0.3s;margin-top:1rem;font-size:1rem}
         .btn-upload:hover{background:var(--primary-dark);transform:translateY(-2px)}
+        @media(max-width:600px){.btn-upload{padding:0.85rem;font-size:0.95rem}}
+
+        /* Amenities section mobile */
+        .amenities-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0.7rem}
+        @media(max-width:600px){.amenities-grid{grid-template-columns:1fr}}
 
         /* ===== PROPERTIES HEADER ===== */
         .properties-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem;flex-wrap:wrap;gap:1rem}
         .properties-header h2{color:var(--primary);display:flex;align-items:center;gap:0.5rem}
         .search-box{display:flex;align-items:center;gap:0.5rem;background:var(--bg-secondary);padding:0.5rem 1rem;border-radius:10px;border:2px solid var(--border)}
         .search-box input{background:transparent;border:none;color:var(--text-primary);font-size:0.9rem;width:250px}
+        @media(max-width:480px){.search-box input{width:140px}}
         .search-box input:focus{outline:none}
         .search-box i{color:var(--text-muted)}
         .properties-grid{display:grid;grid-template-columns:1fr;gap:2rem}
@@ -186,21 +220,15 @@
         /* ===== PROPERTY CARD ===== */
         .property-card{width:100%;background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,0.15);padding:24px;margin:0 auto;transition:all 0.3s;border:1px solid rgba(201,162,39,0.2);position:relative;cursor:pointer}
         .property-card:hover{transform:translateY(-5px);box-shadow:0 20px 40px rgba(201,162,39,0.2);border-color:var(--primary)}
-
-        /* Card Header */
         .card-header{text-align:center;margin-bottom:16px;padding-bottom:14px;border-bottom:2px solid #eee}
         .card-header h1{color:#1a2a45;font-size:26px;font-weight:700;letter-spacing:0.5px}
         .card-header p{color:var(--primary);font-size:15px;font-weight:500;margin-top:4px}
-
-        /* Badges */
         .card-badges{display:flex;justify-content:center;align-items:center;gap:10px;margin-bottom:14px;flex-wrap:wrap}
         .status-badge{padding:7px 18px;border-radius:30px;font-size:12px;font-weight:600;text-transform:uppercase;box-shadow:0 2px 8px rgba(0,0,0,0.15)}
         .status-badge.rent{background:#10b981;color:white}
         .status-badge.sale{background:#f59e0b;color:white}
         .status-badge.under-construction{background:#ef4444;color:white}
         .status-badge.sold-out{background:#6b7280;color:white}
-
-        /* COUNTDOWN TIMER BADGE */
         .timer-badge{padding:7px 16px;border-radius:30px;font-size:12px;font-weight:700;background:linear-gradient(135deg,#1a2a45,#0c3554);color:#fff;display:flex;align-items:center;gap:6px;box-shadow:0 2px 10px rgba(0,0,0,0.3);border:1.5px solid var(--primary)}
         .timer-badge .timer-icon{color:var(--primary);font-size:14px}
         .timer-badge .countdown{color:var(--primary);font-family:monospace;font-size:13px;letter-spacing:0.5px}
@@ -208,46 +236,30 @@
         .timer-badge.urgent .countdown{color:#fca5a5}
         .timer-badge.available{background:linear-gradient(135deg,#064e3b,#065f46);border-color:#10b981}
         .timer-badge.available .countdown{color:#6ee7b7}
-
         @keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.03)}100%{transform:scale(1)}}
-
         .date-badge{padding:6px 14px;border-radius:30px;font-size:11px;background:#1a2a45;color:white;display:flex;align-items:center;gap:5px}
-
-        /* Image Grid */
-        .grid-main{display:grid;grid-template-columns:1fr 2fr;gap:10px;margin-bottom:10px;align-items:stretch}
-        .grid-bottom{display:grid;grid-template-columns:2fr 1fr;gap:10px;margin-bottom:18px;align-items:stretch}
-        .right-column{display:grid;grid-template-rows:repeat(3,1fr);gap:10px;height:160px}
-        .img{position:relative;overflow:hidden;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,0.1)}
-        .img img{width:100%;height:100%;object-fit:cover;transition:transform 0.3s;display:block}
-        .grid-main .img{height:160px}
-        .grid-bottom>.img{height:160px}
-        .right-column .img{height:100%}
+        /* ===== UNIFORM 3x2 IMAGE GRID — all 6 images exact same size ===== */
+        .img-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:18px}
+        .img{position:relative;overflow:hidden;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,0.1);aspect-ratio:4/3;width:100%}
+        .img img{width:100%;height:100%;object-fit:cover;transition:transform 0.3s;display:block;position:absolute;top:0;left:0}
         .img:hover img{transform:scale(1.05)}
+        /* keep old grid classes harmless (used nowhere now) */
+        .grid-main,.grid-bottom,.right-column{display:contents}
         .label{position:absolute;bottom:8px;left:10px;color:#000;font-size:10px;font-weight:500;background:rgba(255,255,255,0.92);padding:3px 10px;border-radius:20px;letter-spacing:0.3px;white-space:nowrap;max-width:calc(100% - 22px);overflow:hidden;text-overflow:ellipsis}
-
-        /* Price Row */
         .price-row{display:flex;align-items:center;gap:16px;margin:16px 0;flex-wrap:wrap}
         .price{background:#0c3554;color:#fff;padding:10px 24px;border-radius:40px;font-size:14px;font-weight:600;letter-spacing:0.5px;box-shadow:0 4px 12px rgba(12,53,84,0.3)}
         .title{font-size:22px;color:#1a2a45;font-weight:600;line-height:1.2}
-
-        /* Location Info */
         .location-info{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px;padding:10px 14px;background:#f8f9fa;border-radius:10px;border-left:3px solid var(--primary)}
         .location-item{font-size:12px;color:#333;display:flex;align-items:center;gap:5px}
         .location-item i{color:var(--primary)}
         .location-item strong{color:#0c3554}
-
-        /* Info Grid */
         .info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px;background:#f8f9fa;padding:14px;border-radius:12px}
         .info-box{font-size:12px;color:#333;line-height:1.5}
         .info-box b{display:block;color:#0c3554;font-size:13px;margin-bottom:4px}
-
-        /* Features */
         .features{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
-        @media(max-width:768px){.features{grid-template-columns:repeat(2,1fr)}.grid-main,.grid-bottom{grid-template-columns:1fr}.info-grid{grid-template-columns:1fr}}
+        @media(max-width:768px){.features{grid-template-columns:repeat(2,1fr)}.img-grid{grid-template-columns:repeat(2,1fr)}.info-grid{grid-template-columns:1fr}}
         .feature{background:#f3f4f6;padding:8px 12px;border-radius:30px;font-size:11px;display:flex;align-items:center;gap:6px;color:#333;font-weight:500;box-shadow:0 2px 5px rgba(0,0,0,0.05)}
         .feature i{color:var(--primary);font-size:14px}
-
-        /* Contact - Updated: Only numbers without buttons */
         .contact{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-top:14px;padding-top:14px;border-top:2px solid #eee}
         .numbers{font-size:13px;color:#333;display:flex;flex-direction:column;gap:5px}
         .numbers div{margin:4px 0;display:flex;align-items:center;gap:8px;cursor:pointer;transition:color 0.3s;padding:5px 8px;border-radius:8px}
@@ -257,21 +269,13 @@
         .btns{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
         .btn{padding:9px 18px;border:none;border-radius:40px;color:#fff;font-size:12px;font-weight:600;cursor:pointer;transition:all 0.3s;display:inline-flex;align-items:center;gap:5px;height:36px;white-space:nowrap}
         .btn:hover{transform:translateY(-2px);box-shadow:0 5px 15px rgba(0,0,0,0.2)}
-        
-        /* NEW: Video Button */
         .video-btn{background:linear-gradient(135deg,#e1306c,#c13584);color:white}
-        .video-btn:hover{transform:translateY(-2px);box-shadow:0 5px 15px rgba(225,48,108,0.4)}
-        
-        /* NEW: Screenshot Button */
+        .video-btn:hover{box-shadow:0 5px 15px rgba(225,48,108,0.4)}
         .screenshot-btn{background:linear-gradient(135deg,#3b82f6,#2563eb);color:white}
-        .screenshot-btn:hover{transform:translateY(-2px);box-shadow:0 5px 15px rgba(59,130,246,0.4)}
-        
-        .contact-btn{background:linear-gradient(135deg,#c9a227,#b88945);display:none} /* Hidden */
+        .screenshot-btn:hover{box-shadow:0 5px 15px rgba(59,130,246,0.4)}
         .download-btn{background:#0c3554}
         .edit-btn{background:linear-gradient(135deg,#3b82f6,#2563eb);color:white;padding:9px 18px;border:none;border-radius:40px;cursor:pointer;font-size:12px;font-weight:600;transition:all 0.3s;display:inline-flex;align-items:center;gap:5px;height:36px;white-space:nowrap}
         .edit-btn:hover{transform:translateY(-2px);box-shadow:0 5px 15px rgba(59,130,246,0.4)}
-
-        /* Admin Actions */
         .admin-actions{display:flex;gap:8px;margin-top:10px;width:100%;justify-content:flex-end;flex-wrap:wrap;align-items:center}
         .approve-btn,.delete-btn,.status-btn{padding:9px 16px;border:none;border-radius:40px;cursor:pointer;font-size:12px;font-weight:600;transition:all 0.3s;display:inline-flex;align-items:center;gap:5px;height:36px;white-space:nowrap}
         .approve-btn{background:#10b981;color:white}
@@ -281,7 +285,7 @@
         .status-btn{background:var(--primary);color:#000}
         .status-btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(201,162,39,0.4)}
 
-        /* Edit Modal */
+        /* Modals */
         .edit-modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.8);z-index:2000;justify-content:center;align-items:center;padding:20px}
         .edit-modal.active{display:flex}
         .edit-modal-content{background:white;border-radius:20px;max-width:600px;width:100%;max-height:90vh;overflow-y:auto;padding:30px;position:relative}
@@ -290,29 +294,21 @@
         .edit-form-group label{display:block;margin-bottom:5px;color:#333;font-weight:500}
         .edit-form-group input,.edit-form-group select,.edit-form-group textarea{width:100%;padding:10px;border:2px solid #ddd;border-radius:10px;font-family:'Poppins',sans-serif}
         .save-edit-btn{width:100%;padding:12px;background:var(--primary);color:#000;border:none;border-radius:10px;font-weight:600;cursor:pointer;margin-top:20px}
-
-        /* Video Modal */
         .video-modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.95);z-index:3000;justify-content:center;align-items:center;padding:20px}
         .video-modal.active{display:flex}
         .video-content{background:#fff;border-radius:20px;max-width:800px;width:100%;padding:20px;position:relative}
         .video-close{position:absolute;top:-15px;right:-15px;width:40px;height:40px;background:var(--danger);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;color:white;font-size:20px;z-index:1}
         .video-wrapper{width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
-        .video-wrapper iframe{width:100%;height:100%;border:none}
+        .video-wrapper iframe,.video-wrapper video{width:100%;height:100%;border:none}
         .video-input-group{display:flex;gap:10px;margin-top:15px}
         .video-input-group input{flex:1;padding:12px;border:2px solid #ddd;border-radius:10px;font-size:14px}
         .video-input-group button{padding:12px 20px;background:var(--primary);border:none;border-radius:10px;font-weight:600;cursor:pointer}
-
-        /* Screenshot Preview */
         .screenshot-preview{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.9);z-index:4000;display:none;justify-content:center;align-items:center;padding:20px}
         .screenshot-preview.active{display:flex}
         .screenshot-image{max-width:90%;max-height:90%;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,0.5)}
-
-        /* Toast */
         .notification-toast{position:fixed;top:100px;right:20px;z-index:9999;background:white;color:#333;padding:12px 20px;border-radius:50px;box-shadow:0 5px 20px rgba(0,0,0,0.2);display:flex;align-items:center;gap:10px;transform:translateX(400px);transition:transform 0.3s;border-left:4px solid var(--primary)}
         .notification-toast.show{transform:translateX(0)}
         .notification-toast i{color:var(--primary);font-size:18px}
-
-        /* Property Modal */
         .property-modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.98);z-index:2000;justify-content:center;align-items:center;padding:1rem;overflow-y:auto}
         .property-modal.active{display:flex}
         .modal-content{background:#fff;border-radius:24px;max-width:1000px;width:100%;max-height:90vh;overflow-y:auto;position:relative}
@@ -343,14 +339,12 @@
         .btn-share:hover{background:var(--primary);color:#000}
         .btn-download{background:var(--primary);color:#000}
         .btn-download:hover{background:var(--primary-dark)}
-
-        /* No Results */
         .no-results{text-align:center;padding:3rem 1rem;color:#fff;grid-column:1 / -1}
         .no-results i{font-size:4rem;margin-bottom:1rem;color:var(--primary)}
         .no-results h3{font-size:24px;margin-bottom:0.5rem}
         .no-results p{color:#999}
 
-        /* ===== SHARE MODAL ===== */
+        /* Share Modal */
         .share-modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.85);z-index:4000;justify-content:center;align-items:flex-end;padding:0}
         .share-modal.active{display:flex;animation:slideUp .3s ease}
         @keyframes slideUp{from{transform:translateY(100%)}to{transform:translateY(0)}}
@@ -386,7 +380,8 @@
         .share-pdf-btn{padding:9px 18px;background:linear-gradient(135deg,#c9a227,#b48a1a);border:none;border-radius:30px;color:#000;font-weight:700;font-size:12px;cursor:pointer;white-space:nowrap;flex-shrink:0}
         .share-close-btn{width:100%;padding:13px;background:#f0f0f0;border:none;border-radius:14px;font-size:14px;font-weight:600;color:#555;cursor:pointer;margin-top:4px}
         .share-close-btn:hover{background:#e0e0e0}
-        /* Timer Edit Modal */
+
+        /* Timer Modal */
         .timer-edit-modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.8);z-index:3000;justify-content:center;align-items:center;padding:20px}
         .timer-edit-modal.active{display:flex}
         .timer-edit-content{background:#1a2a45;border-radius:20px;max-width:500px;width:100%;padding:30px;border:2px solid var(--primary);position:relative}
@@ -397,6 +392,12 @@
         .timer-field input:focus,.timer-field select:focus{outline:none;border-color:var(--primary)}
         .timer-save-btn{width:100%;padding:12px;background:var(--primary);color:#000;border:none;border-radius:10px;font-weight:700;cursor:pointer;margin-top:10px;font-size:15px}
         .timer-close-btn{position:absolute;top:15px;right:15px;background:transparent;border:none;color:#fff;font-size:20px;cursor:pointer}
+
+        /* Section headings */
+        .section-heading{color:var(--primary);margin:1rem 0 0.5rem;font-size:1rem;display:flex;align-items:center;gap:8px;grid-column:span 2}
+        @media(max-width:600px){.section-heading{grid-column:span 1}}
+        .section-divider{grid-column:span 2;border:none;border-top:1px solid var(--border);margin:0.5rem 0}
+        @media(max-width:600px){.section-divider{grid-column:span 1}}
     </style>
 </head>
 <body>
@@ -433,8 +434,8 @@
             </select>
         </div>
         <div class="timer-field">
-            <label>Available In (text, e.g. "3 days", "2 weeks")</label>
-            <input type="text" id="timerAvailableText" placeholder="e.g. 3 days, 1 week, 2 hours">
+            <label>Available In (text)</label>
+            <input type="text" id="timerAvailableText" placeholder="e.g. 3 days, 1 week">
         </div>
         <div class="timer-field">
             <label>Available Date & Time</label>
@@ -444,7 +445,7 @@
     </div>
 </div>
 
-<!-- Video Modal -->
+<!-- Video Modal (View) -->
 <div id="videoModal" class="video-modal">
     <div class="video-content">
         <div class="video-close" onclick="closeVideoModal()"><i class="fas fa-times"></i></div>
@@ -465,7 +466,7 @@
 <div class="login-page" id="loginPage">
     <div class="login-container">
         <div class="header-brand">
-            <img src="image-removebg-preview.png" alt="UAE Properties Logo" class="header-logo">
+            <img src="image-removebg-preview.png" alt="UAE Properties Logo" class="header-logo" onerror="this.style.display='none'">
             <h1>UAE Properties</h1>
             <p class="subtitle">Premium Property Portal</p>
         </div>
@@ -475,11 +476,11 @@
         </div>
         <div class="login-form">
             <div class="form-group">
-                <label style="color: #000;">Username</label>
+                <label style="color:#000;">Username</label>
                 <input type="text" id="username" placeholder="Enter username" value="user">
             </div>
             <div class="form-group">
-                <label style="color: #000;">Password</label>
+                <label style="color:#000;">Password</label>
                 <input type="password" id="password" placeholder="Enter password" value="password123">
             </div>
             <button class="login-btn" onclick="handleLogin()">Login to Dashboard</button>
@@ -491,7 +492,7 @@
 <div class="dashboard" id="dashboard">
     <nav class="navbar">
         <div class="logo-box">
-            <img src="image-removebg-preview.png" alt="UAE Properties Logo" class="logo-img">
+            <img src="image-removebg-preview.png" alt="UAE Properties Logo" class="logo-img" onerror="this.style.display='none'">
             <div class="logo-text">UAE Properties<span>Premium Real Estate</span></div>
         </div>
         <div class="nav-links" id="navLinks">
@@ -603,10 +604,13 @@
                 <div class="properties-grid" id="propertiesGrid"></div>
             </div>
 
+            <!-- ===== UPLOAD SECTION ===== -->
             <div id="uploadSection" style="display:none;">
                 <div class="upload-form">
                     <h2><i class="fas fa-upload"></i> Upload New Property</h2>
                     <div class="form-grid">
+
+                        <!-- Basic Info -->
                         <div class="form-group full-width">
                             <label>Property Title <span style="color:var(--primary);">*</span></label>
                             <input type="text" id="propertyTitle" placeholder="e.g., Skyline Residencies">
@@ -626,12 +630,12 @@
                         </div>
                         <div class="form-group">
                             <label>Area <span style="color:var(--primary);">*</span></label>
-                            <select id="propertyArea" onchange="loadSubAreasForUpload(); document.getElementById('propertySubAreaText').value='';" ><option value="">Select Area</option></select>
+                            <select id="propertyArea" onchange="loadSubAreasForUpload(); document.getElementById('propertySubAreaText').value='';"></select>
                         </div>
                         <div class="form-group">
                             <label>Sub Area</label>
                             <select id="propertySubArea" onchange="syncSubAreaText()" style="margin-bottom:6px;"><option value="">Select Sub Area</option></select>
-                            <input type="text" id="propertySubAreaText" placeholder="Or type sub area manually..." style="width:100%;padding:0.8rem;background:#fff;border:2px solid var(--border);border-radius:10px;color:#333;font-size:0.9rem;margin-top:4px;">
+                            <input type="text" id="propertySubAreaText" placeholder="Or type sub area manually..." style="width:100%;padding:0.75rem;background:#fff;border:2px solid var(--border);border-radius:10px;color:#333;font-size:0.9rem;margin-top:4px;">
                         </div>
                         <div class="form-group">
                             <label>Property Type <span style="color:var(--primary);">*</span></label>
@@ -698,7 +702,7 @@
                         </div>
                         <div class="form-group">
                             <label>Price (AED) <span style="color:var(--primary);">*</span></label>
-                            <input type="number" id="propertyPrice" placeholder="e.g., 280000">
+                            <input type="number" id="propertyPrice" placeholder="e.g., 280000" inputmode="numeric">
                         </div>
                         <div class="form-group">
                             <label>Property Status <span style="color:var(--primary);">*</span></label>
@@ -721,19 +725,15 @@
                         </div>
                         <div class="form-group">
                             <label>Size (Sq Ft) <span style="color:var(--primary);">*</span></label>
-                            <input type="number" id="propertyAreaSize" placeholder="e.g., 500">
+                            <input type="number" id="propertyAreaSize" placeholder="e.g., 500" inputmode="numeric">
                         </div>
                         <div class="form-group">
                             <label>Bedrooms</label>
-                            <input type="number" id="propertyBedrooms" placeholder="Number of bedrooms" value="0">
+                            <input type="number" id="propertyBedrooms" placeholder="Number of bedrooms" value="0" inputmode="numeric">
                         </div>
                         <div class="form-group">
                             <label>Bathrooms</label>
-                            <input type="number" id="propertyBathrooms" placeholder="Number of bathrooms" value="1">
-                        </div>
-                        <div class="form-group">
-                            <label>Video URL (YouTube/MP4)</label>
-                            <input type="url" id="propertyVideoUrl" placeholder="https://youtube.com/watch?v=...">
+                            <input type="number" id="propertyBathrooms" placeholder="Number of bathrooms" value="1" inputmode="numeric">
                         </div>
                         <div class="form-group">
                             <label>Available In (text)</label>
@@ -747,33 +747,81 @@
                             <label>Description</label>
                             <textarea id="propertyDescription" placeholder="Detailed description of the property..."></textarea>
                         </div>
+
+                        <!-- ===== VIDEO UPLOAD SECTION ===== -->
+                        <div class="video-upload-section">
+                            <h3><i class="fas fa-video" style="color:var(--primary)"></i> Property Video</h3>
+                            <div class="video-tabs">
+                                <button type="button" class="video-tab-btn active" onclick="switchVideoTab('url', this)">
+                                    <i class="fas fa-link"></i> YouTube / URL
+                                </button>
+                                <button type="button" class="video-tab-btn" onclick="switchVideoTab('file', this)">
+                                    <i class="fas fa-file-video"></i> Upload Video File
+                                </button>
+                            </div>
+
+                            <!-- URL Tab -->
+                            <div class="video-tab-content active" id="videoTabUrl">
+                                <div class="video-url-input-wrap">
+                                    <input type="url" id="propertyVideoUrl" placeholder="https://youtube.com/watch?v=... or direct video URL">
+                                    <button type="button" class="video-preview-btn" onclick="previewVideoUrl()">
+                                        <i class="fas fa-play"></i> Preview
+                                    </button>
+                                    <div class="video-url-preview" id="videoUrlPreview"></div>
+                                </div>
+                            </div>
+
+                            <!-- File Upload Tab -->
+                            <div class="video-tab-content" id="videoTabFile">
+                                <div class="video-file-upload" onclick="document.getElementById('videoFileInput').click()">
+                                    <input type="file" id="videoFileInput" accept="video/*" onchange="handleVideoFileSelect(this)">
+                                    <label class="video-file-upload-label" id="videoFileLabel">
+                                        <i class="fas fa-cloud-upload-alt"></i>
+                                        <span>Click to upload video</span>
+                                        <small>MP4, MOV, AVI, WebM supported • Max 100MB</small>
+                                    </label>
+                                </div>
+                                <div class="video-file-selected" id="videoFileSelected">
+                                    <i class="fas fa-check-circle" style="color:var(--success)"></i>
+                                    <span id="videoFileName">video.mp4</span>
+                                    <button type="button" class="video-remove-btn" onclick="removeVideoFile()"><i class="fas fa-times"></i></button>
+                                </div>
+                                <div class="video-url-preview" id="videoFilePreview" style="margin-top:10px"></div>
+                            </div>
+                        </div>
+
+                        <!-- Amenities -->
+                        <hr class="section-divider">
+                        <h3 class="section-heading"><i class="fas fa-check-circle"></i> Amenities</h3>
                         <div class="form-group full-width">
-                            <h3 style="color:var(--primary);margin:1rem 0;">Amenities</h3>
+                            <div class="amenities-grid">
+                                <div class="form-group" style="margin-bottom:0">
+                                    <label>Balcony</label>
+                                    <select id="balcony"><option value="yes">Yes</option><option value="no" selected>No</option></select>
+                                </div>
+                                <div class="form-group" style="margin-bottom:0">
+                                    <label>Attached Washroom</label>
+                                    <select id="attachedWashroom"><option value="yes">Yes</option><option value="no" selected>No</option></select>
+                                </div>
+                                <div class="form-group" style="margin-bottom:0">
+                                    <label>Window</label>
+                                    <select id="window"><option value="yes">Yes</option><option value="no" selected>No</option></select>
+                                </div>
+                                <div class="form-group" style="margin-bottom:0">
+                                    <label>Common Washroom</label>
+                                    <select id="commonWashroom"><option value="yes">Yes</option><option value="no" selected>No</option></select>
+                                </div>
+                                <div class="form-group" style="margin-bottom:0">
+                                    <label>Full Closed</label>
+                                    <select id="fullClosed"><option value="yes">Yes</option><option value="no" selected>No</option></select>
+                                </div>
+                            </div>
                         </div>
-                        <div class="form-group">
-                            <label>Balcony</label>
-                            <select id="balcony"><option value="yes">Yes</option><option value="no" selected>No</option></select>
-                        </div>
-                        <div class="form-group">
-                            <label>Attached Washroom</label>
-                            <select id="attachedWashroom"><option value="yes">Yes</option><option value="no" selected>No</option></select>
-                        </div>
-                        <div class="form-group">
-                            <label>Window</label>
-                            <select id="window"><option value="yes">Yes</option><option value="no" selected>No</option></select>
-                        </div>
-                        <div class="form-group">
-                            <label>Common Washroom</label>
-                            <select id="commonWashroom"><option value="yes">Yes</option><option value="no" selected>No</option></select>
-                        </div>
-                        <div class="form-group">
-                            <label>Full Closed</label>
-                            <select id="fullClosed"><option value="yes">Yes</option><option value="no" selected>No</option></select>
-                        </div>
+
+                        <!-- Images -->
                         <div class="image-upload-section">
                             <h3><i class="fas fa-images"></i> Property Images & Labels (6 photos)</h3>
                             <div class="image-slots-grid">
-                                <!-- Slots 1-6 -->
                                 <div class="image-slot">
                                     <div class="image-slot-preview" onclick="triggerUpload(1)"><span class="slot-num">1</span><div class="image-slot-placeholder" id="ph1"><i class="fas fa-camera"></i><span>Click to upload</span></div><img id="prev1" alt=""><button class="slot-remove" id="rm1" onclick="removeImage(event,1)"><i class="fas fa-times"></i></button></div>
                                     <input type="file" id="img1" accept="image/*" onchange="previewImage(1)">
@@ -806,32 +854,38 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="form-group full-width">
-                            <h3 style="color:var(--primary);margin:1rem 0;">Contact Information</h3>
-                        </div>
+
+                        <!-- Contact Info -->
+                        <hr class="section-divider">
+                        <h3 class="section-heading"><i class="fas fa-phone"></i> Contact Information</h3>
                         <div class="form-group">
                             <label>WhatsApp Number</label>
-                            <input type="text" id="whatsappNumber" placeholder="+971 50 123 4567" value="+971 50 123 4567">
+                            <input type="tel" id="whatsappNumber" placeholder="+971 50 123 4567" value="+971 50 123 4567" inputmode="tel">
                         </div>
                         <div class="form-group">
                             <label>Phone Number</label>
-                            <input type="text" id="phoneNumber" placeholder="+971 4 987 6543" value="+971 4 987 6543">
+                            <input type="tel" id="phoneNumber" placeholder="+971 4 987 6543" value="+971 4 987 6543" inputmode="tel">
                         </div>
                         <div class="form-group">
                             <label>Profile Code</label>
-                            <input type="text" id="profileCode" readonly placeholder="Auto-generated">
+                            <input type="text" id="profileCode" readonly placeholder="Auto-generated" style="background:#e9ecef;cursor:not-allowed;">
                         </div>
                         <div class="form-group">
-                            <label>Location Link</label>
-                            <input type="text" id="locationLink" placeholder="Google Maps link" value="https://maps.google.com">
+                            <label>Location Link (Google Maps)</label>
+                            <input type="url" id="locationLink" placeholder="https://maps.google.com" value="https://maps.google.com">
                         </div>
-                    </div>
-                    <button class="btn-upload" onclick="uploadProperty()"><i class="fas fa-upload"></i> Upload Property</button>
+
+                    </div><!-- end form-grid -->
+                    <button class="btn-upload" onclick="uploadProperty()">
+                        <i class="fas fa-upload"></i> Upload Property
+                    </button>
                 </div>
             </div>
-        </div>
-    </div>
-</div>
+            <!-- end uploadSection -->
+
+        </div><!-- end content-area -->
+    </div><!-- end main-container -->
+</div><!-- end dashboard -->
 
 <!-- Property Details Modal -->
 <div class="property-modal" id="propertyModal">
@@ -878,92 +932,119 @@ const defaultCityAreas = {
 const defaultSubAreas = {
     'Downtown Dubai':['Burj Khalifa','The Address','South Ridge','The Lofts'],
     'Palm Jumeirah':['Atlantis','The Palm Tower','Shoreline','Frond Villas'],
-    'Dubai Marina':['Marina Walk','JBR','Marina Towers','Dubai Marina Mall'],
+    'Dubai Marina':['Marina Walk','JBR','Marina Towers'],
     'JLT':['Cluster A','Cluster B','Cluster C','Cluster D'],
-    'Business Bay':['Executive Towers','Bay Avenue','Marquise Square','The Opus']
+    'Business Bay':['Executive Towers','Bay Avenue','Marquise Square']
 };
 let customAreas = JSON.parse(localStorage.getItem('customAreas')) || JSON.parse(JSON.stringify(defaultCityAreas));
 let customSubAreas = JSON.parse(localStorage.getItem('customSubAreas')) || JSON.parse(JSON.stringify(defaultSubAreas));
-const propertyTypes = ['Studio Apartment','Bed Space','Partition','Room','Hall','1 BHK','2 BHK','3 BHK','4 BHK','5 BHK','6 BHK','7 BHK','8 BHK','9 BHK','10 BHK','11 BHK','12 BHK','13 BHK','14 BHK','15 BHK','16 BHK','17 BHK','18 BHK','19 BHK','20 BHK','Villa','1 BHK Villa','2 BHK Villa','3 BHK Villa','4 BHK Villa','5 BHK Villa','6 BHK Villa','7 BHK Villa','8 BHK Villa','9 BHK Villa','10 BHK Villa','11 BHK Villa','12 BHK Villa','13 BHK Villa','14 BHK Villa','15 BHK Villa','16 BHK Villa','17 BHK Villa','18 BHK Villa','19 BHK Villa','20 BHK Villa','Warehouse','Shop','Office - Building','Office - Street'];
+const propertyTypes = [
+    'Studio Apartment','Bed Space','Partition','Room','Hall',
+    '1 BHK','2 BHK','3 BHK','4 BHK','5 BHK','6 BHK','7 BHK','8 BHK','9 BHK','10 BHK',
+    '11 BHK','12 BHK','13 BHK','14 BHK','15 BHK','16 BHK','17 BHK','18 BHK','19 BHK','20 BHK',
+    'Villa',
+    '1 BHK Villa','2 BHK Villa','3 BHK Villa','4 BHK Villa','5 BHK Villa','6 BHK Villa','7 BHK Villa','8 BHK Villa','9 BHK Villa','10 BHK Villa',
+    '11 BHK Villa','12 BHK Villa','13 BHK Villa','14 BHK Villa','15 BHK Villa','16 BHK Villa','17 BHK Villa','18 BHK Villa','19 BHK Villa','20 BHK Villa',
+    'Warehouse','Shop','Office - Building','Office - Street'
+];
 const validUser = {username:'user',password:'password123'};
 const validAdmin = {username:'admin',password:'admin123'};
 let currentUser = null;
-// Version check - agar purana data hai to clear karo
-const DATA_VERSION = 'v4';
+const DATA_VERSION = 'v5';
 if(localStorage.getItem('dataVersion') !== DATA_VERSION){
     localStorage.removeItem('properties');
     localStorage.setItem('dataVersion', DATA_VERSION);
 }
 let properties = JSON.parse(localStorage.getItem('properties')) || [];
-let activeTimerType = 'user'; // track login tab
 
-// Sample data with video URLs
+// Sample data
 if(properties.length===0){
     const today=new Date();
     const in1day=new Date(today); in1day.setDate(in1day.getDate()+1);
     const in7days=new Date(today); in7days.setDate(in7days.getDate()+7);
     const in3days=new Date(today); in3days.setDate(in3days.getDate()+3);
-    // Different upload dates to demo sorting (newest on top)
-    const day0=new Date(today); // aaj
-    const day1=new Date(today); day1.setDate(day1.getDate()-1); // kal
-    const day2=new Date(today); day2.setDate(day2.getDate()-2); // 2 din pehle
+    const day0=new Date(today);
+    const day1=new Date(today); day1.setDate(day1.getDate()-1);
+    const day2=new Date(today); day2.setDate(day2.getDate()-2);
     properties=[
-        {
-            id:1, profileCode:'561', title:'Skyline Residencies', city:'Dubai', area:'Dubai Marina', subArea:'Marina Walk',
-            type:'Studio Apartment', price:280000, propertyStatus:'rent', rentalType:'monthly',
-            bedrooms:0, bathrooms:1, areaSize:500,
-            description:'Beautiful studio in prime location with stunning marina views. Modern furnishings, high-speed internet, gym and pool access included.',
-            amenities:{balcony:'yes',attachedWashroom:'yes',window:'yes',commonWashroom:'no',fullClosed:'yes'},
-            imageLabels:{main:'Balcony',second:'Master Bedroom',third:'Kitchen',fourth:'Living Room',fifth:'Bathroom',sixth:'View'},
-            vacancy:3,
-            images:['https://images.unsplash.com/photo-1501183638710-841dd1904471?w=800','https://images.unsplash.com/photo-1554995207-c18c203602cb?w=800','https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800','https://images.unsplash.com/photo-1560448075-bb4caa6c0c39?w=800','https://images.unsplash.com/photo-1560184897-ae75f418493e?w=800','https://images.unsplash.com/photo-1560185009-5bf9f2849488?w=800'],
-            contact:{whatsapp:'+971 50 123 4567',phone:'+971 4 987 6543'},
-            locationLink:'https://maps.google.com',
-            videoUrl:'https://youtu.be/WFXV9kNllRw?si=0_SV01MrgH71uBwN',
-            userId:'user', status:'approved',
-            createdAt:day2.toISOString(),
-            availableFrom:in1day.toISOString(),
-            availableIn:'1 day',
-            timerUpdatedAt:day2.toISOString()
-        },
-        {
-            id:2, profileCode:'562', title:'Luxury Villa with Pool', city:'Dubai', area:'Palm Jumeirah', subArea:'Shoreline',
-            type:'5 BHK Villa', price:8500000, propertyStatus:'sale', rentalType:'sale',
-            bedrooms:5, bathrooms:7, areaSize:5000,
-            description:'Luxury villa with private pool and beach access. Stunning views of the Arabian Gulf. Smart home technology throughout.',
-            amenities:{balcony:'yes',attachedWashroom:'yes',window:'yes',commonWashroom:'no',fullClosed:'yes'},
-            imageLabels:{main:'Balcony',second:'Master Bedroom',third:'Kitchen',fourth:'Pool',fifth:'Garden',sixth:'View'},
-            vacancy:1,
-            images:['https://images.unsplash.com/photo-1613977257363-707ba9348227?w=800','https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800','https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800','https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800','https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800','https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800'],
-            contact:{whatsapp:'+971 50 987 6543',phone:'+971 4 123 4567'},
-            locationLink:'https://maps.google.com',
-            videoUrl:'https://youtu.be/WFXV9kNllRw?si=0_SV01MrgH71uBwN',
-            userId:'user', status:'approved',
-            createdAt:day1.toISOString(),
-            availableFrom:in7days.toISOString(),
-            availableIn:'7 days',
-            timerUpdatedAt:day1.toISOString()
-        },
-        {
-            id:3, profileCode:'563', title:'Modern 2BHK Near Mall', city:'Abu Dhabi', area:'Al Reem Island', subArea:'',
-            type:'2 BHK', price:95000, propertyStatus:'under-construction', rentalType:'yearly',
-            bedrooms:2, bathrooms:2, areaSize:1200,
-            description:'Modern 2 BHK apartment under construction. Expected handover soon. Pre-booking available.',
-            amenities:{balcony:'yes',attachedWashroom:'yes',window:'yes',commonWashroom:'no',fullClosed:'no'},
-            imageLabels:{main:'Living Room',second:'Bedroom 1',third:'Kitchen',fourth:'Bedroom 2',fifth:'Bathroom',sixth:'View'},
-            vacancy:5,
-            images:['https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800','https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800','https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800','https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800','https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800','https://images.unsplash.com/photo-1560185007-c5ca9d2c014d?w=800'],
-            contact:{whatsapp:'+971 55 456 7890',phone:'+971 2 345 6789'},
-            locationLink:'https://maps.google.com',
-            videoUrl:'https://youtu.be/WFXV9kNllRw?si=0_SV01MrgH71uBwN',
-            userId:'user', status:'approved',
-            createdAt:day0.toISOString(),
-            availableFrom:in3days.toISOString(),
-            availableIn:'3 days',
-            timerUpdatedAt:day0.toISOString()
-        }
+        {id:1,profileCode:'561',title:'Skyline Residencies',city:'Dubai',area:'Dubai Marina',subArea:'Marina Walk',type:'Studio Apartment',price:280000,propertyStatus:'rent',rentalType:'monthly',bedrooms:0,bathrooms:1,areaSize:500,description:'Beautiful studio in prime location with stunning marina views. Modern furnishings, high-speed internet, gym and pool access included.',amenities:{balcony:'yes',attachedWashroom:'yes',window:'yes',commonWashroom:'no',fullClosed:'yes'},imageLabels:{main:'Balcony',second:'Master Bedroom',third:'Kitchen',fourth:'Living Room',fifth:'Bathroom',sixth:'View'},vacancy:3,images:['https://images.unsplash.com/photo-1501183638710-841dd1904471?w=800','https://images.unsplash.com/photo-1554995207-c18c203602cb?w=800','https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800','https://images.unsplash.com/photo-1560448075-bb4caa6c0c39?w=800','https://images.unsplash.com/photo-1560184897-ae75f418493e?w=800','https://images.unsplash.com/photo-1560185009-5bf9f2849488?w=800'],contact:{whatsapp:'+971 50 123 4567',phone:'+971 4 987 6543'},locationLink:'https://maps.google.com',videoUrl:'https://www.youtube.com/embed/dQw4w9WgXcQ',userId:'user',status:'approved',createdAt:day2.toISOString(),availableFrom:in1day.toISOString(),availableIn:'1 day',timerUpdatedAt:day2.toISOString()},
+        {id:2,profileCode:'562',title:'Luxury Villa with Pool',city:'Dubai',area:'Palm Jumeirah',subArea:'Shoreline',type:'5 BHK Villa',price:8500000,propertyStatus:'sale',rentalType:'sale',bedrooms:5,bathrooms:7,areaSize:5000,description:'Luxury villa with private pool and beach access. Stunning views of the Arabian Gulf. Smart home technology throughout.',amenities:{balcony:'yes',attachedWashroom:'yes',window:'yes',commonWashroom:'no',fullClosed:'yes'},imageLabels:{main:'Balcony',second:'Master Bedroom',third:'Kitchen',fourth:'Pool',fifth:'Garden',sixth:'View'},vacancy:1,images:['https://images.unsplash.com/photo-1613977257363-707ba9348227?w=800','https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800','https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800','https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800','https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800','https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800'],contact:{whatsapp:'+971 50 987 6543',phone:'+971 4 123 4567'},locationLink:'https://maps.google.com',videoUrl:'https://www.youtube.com/embed/3AtDnEC4zak',userId:'user',status:'approved',createdAt:day1.toISOString(),availableFrom:in7days.toISOString(),availableIn:'7 days',timerUpdatedAt:day1.toISOString()},
+        {id:3,profileCode:'563',title:'Modern 2BHK Near Mall',city:'Abu Dhabi',area:'Al Reem Island',subArea:'',type:'2 BHK',price:95000,propertyStatus:'under-construction',rentalType:'yearly',bedrooms:2,bathrooms:2,areaSize:1200,description:'Modern 2 BHK apartment under construction. Expected handover soon.',amenities:{balcony:'yes',attachedWashroom:'yes',window:'yes',commonWashroom:'no',fullClosed:'no'},imageLabels:{main:'Living Room',second:'Bedroom 1',third:'Kitchen',fourth:'Bedroom 2',fifth:'Bathroom',sixth:'View'},vacancy:5,images:['https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800','https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800','https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800','https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800','https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800','https://images.unsplash.com/photo-1560185007-c5ca9d2c014d?w=800'],contact:{whatsapp:'+971 55 456 7890',phone:'+971 2 345 6789'},locationLink:'https://maps.google.com',videoUrl:'https://www.youtube.com/embed/ScMzIvxBSi4',userId:'user',status:'approved',createdAt:day0.toISOString(),availableFrom:in3days.toISOString(),availableIn:'3 days',timerUpdatedAt:day0.toISOString()}
     ];
     localStorage.setItem('properties',JSON.stringify(properties));
+}
+
+// ===== VIDEO UPLOAD FUNCTIONS =====
+let _uploadedVideoBlob = null;
+let _uploadedVideoDataUrl = null;
+
+function switchVideoTab(tab, btn){
+    document.querySelectorAll('.video-tab-btn').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.video-tab-content').forEach(c=>c.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('videoTab'+tab.charAt(0).toUpperCase()+tab.slice(1)).classList.add('active');
+}
+
+function previewVideoUrl(){
+    const url = document.getElementById('propertyVideoUrl').value.trim();
+    const preview = document.getElementById('videoUrlPreview');
+    preview.innerHTML = '';
+    preview.classList.remove('show');
+    if(!url) return;
+    const embedUrl = getYouTubeEmbedUrl(url);
+    if(embedUrl){
+        preview.innerHTML = `<iframe src="${embedUrl}" allowfullscreen frameborder="0" allow="autoplay; encrypted-media"></iframe>`;
+        preview.classList.add('show');
+    } else if(/\.(mp4|webm|ogg|mov)$/i.test(url)){
+        preview.innerHTML = `<video src="${url}" controls></video>`;
+        preview.classList.add('show');
+    } else {
+        showToast('Invalid video URL. Use YouTube link or direct .mp4/.webm URL');
+    }
+}
+
+function handleVideoFileSelect(input){
+    const file = input.files[0];
+    if(!file) return;
+    if(file.size > 100 * 1024 * 1024){
+        showToast('Video too large! Max 100MB allowed.');
+        input.value = '';
+        return;
+    }
+    const selectedEl = document.getElementById('videoFileSelected');
+    document.getElementById('videoFileName').textContent = file.name + ' (' + (file.size/(1024*1024)).toFixed(1) + 'MB)';
+    selectedEl.classList.add('show');
+
+    const preview = document.getElementById('videoFilePreview');
+    const reader = new FileReader();
+    reader.onload = e => {
+        _uploadedVideoDataUrl = e.target.result;
+        preview.innerHTML = `<video src="${e.target.result}" controls></video>`;
+        preview.classList.add('show');
+    };
+    reader.readAsDataURL(file);
+    showToast('Video selected: ' + file.name);
+}
+
+function removeVideoFile(){
+    document.getElementById('videoFileInput').value = '';
+    document.getElementById('videoFileSelected').classList.remove('show');
+    document.getElementById('videoFilePreview').classList.remove('show');
+    document.getElementById('videoFilePreview').innerHTML = '';
+    _uploadedVideoDataUrl = null;
+    showToast('Video removed');
+}
+
+function getFinalVideoUrl(){
+    // Check which tab is active
+    const urlTab = document.getElementById('videoTabUrl');
+    const fileTab = document.getElementById('videoTabFile');
+    if(urlTab.classList.contains('active')){
+        return document.getElementById('propertyVideoUrl').value.trim();
+    } else {
+        // File upload - return data URL (stored locally)
+        return _uploadedVideoDataUrl || '';
+    }
 }
 
 // ===== TOAST =====
@@ -979,7 +1060,6 @@ function hideToast(){document.getElementById('notificationToast').classList.remo
 function switchLoginTab(type,el){
     document.querySelectorAll('.login-tab').forEach(t=>t.classList.remove('active'));
     el.classList.add('active');
-    activeTimerType=type;
     if(type==='admin'){
         document.getElementById('username').value='admin';
         document.getElementById('password').value='admin123';
@@ -1112,10 +1192,7 @@ function loadAreasForUpload(){
 function loadSubAreasForUpload(){
     let area=document.getElementById('propertyArea').value;
     let sel=document.getElementById('propertySubArea');
-    if(!area){
-        sel.innerHTML='<option value="">Select Sub Area</option>';
-        return;
-    }
+    if(!area){sel.innerHTML='<option value="">Select Sub Area</option>';return;}
     let sub=customSubAreas[area]||[];
     sel.innerHTML='<option value="">Select Sub Area</option>'+sub.map(s=>`<option value="${s}">${s}</option>`).join('');
 }
@@ -1190,6 +1267,7 @@ function uploadProperty(){
     const imageUrls=getUploadedImages();
     const labels=getImageLabels();
     const availDate=document.getElementById('availableDate').value;
+    const finalVideoUrl = getFinalVideoUrl();
     const newProperty={
         id:Date.now(),
         profileCode:document.getElementById('profileCode')?.value||Math.floor(560+Math.random()*100),
@@ -1211,131 +1289,122 @@ function uploadProperty(){
         images:imageUrls,
         contact:{whatsapp:document.getElementById('whatsappNumber').value||'+971 50 123 4567',phone:document.getElementById('phoneNumber').value||'+971 4 987 6543'},
         locationLink:document.getElementById('locationLink')?.value||'https://maps.google.com',
-        videoUrl:document.getElementById('propertyVideoUrl')?.value||'',
+        videoUrl:finalVideoUrl,
         availableIn:document.getElementById('availableIn')?.value||'',
         availableFrom:availDate?new Date(availDate).toISOString():'',
         status:'pending',
         userId:currentUser.username,
         createdAt:new Date().toISOString(),
-        timerUpdatedAt:new Date().toISOString() // Nai property = top par
+        timerUpdatedAt:new Date().toISOString()
     };
     if(!newProperty.title||!newProperty.city||!newProperty.area||!newProperty.type||!newProperty.price){alert('Please fill all required fields');return;}
     properties.push(newProperty);
     localStorage.setItem('properties',JSON.stringify(properties));
+    // Reset video fields
+    _uploadedVideoDataUrl = null;
+    document.getElementById('videoFileInput').value = '';
+    document.getElementById('videoFileSelected').classList.remove('show');
+    document.getElementById('videoFilePreview').classList.remove('show');
+    document.getElementById('videoFilePreview').innerHTML = '';
+    document.getElementById('videoUrlPreview').classList.remove('show');
+    document.getElementById('videoUrlPreview').innerHTML = '';
+    document.getElementById('propertyVideoUrl').value = '';
     showToast('Property uploaded! Waiting for admin approval.');
     showSection('properties');
 }
 
-// ===== VIDEO MODAL =====
+// ===== VIDEO MODAL (View) =====
 let currentVideoPropertyId = null;
-
-function openVideoModal(id, e){
-    if(e) e.stopPropagation();
-    const p = properties.find(p => p.id === id);
-    if(!p) return;
-    currentVideoPropertyId = id;
-    const wrapper = document.getElementById('videoWrapper');
-    const url = p.videoUrl || '';
-    
-    if(url.includes('youtube.com') || url.includes('youtu.be')){
-        let embedUrl = url;
-        if(url.includes('watch?v=')){
-            embedUrl = url.replace('watch?v=', 'embed/');
-        } else if(url.includes('youtu.be/')){
-            embedUrl = url.replace('youtu.be/', 'youtube.com/embed/');
-        }
-        wrapper.innerHTML = `<iframe src="${embedUrl}" allowfullscreen></iframe>`;
-    } else if(url){
-        wrapper.innerHTML = `<video src="${url}" controls style="width:100%;height:100%;"></video>`;
+function extractYouTubeID(url){
+    if(!url) return null;
+    const patterns=[/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([^&\n?#]+)/,/youtube\.com\/watch\?.*v=([^&\n?#]+)/,/youtu\.be\/([^&\n?#]+)/];
+    for(let p of patterns){const m=url.match(p);if(m) return m[1];}
+    if(url.includes('/embed/')){const p=url.split('/embed/');if(p.length>1){const id=p[1].split('?')[0];if(id) return id;}}
+    return null;
+}
+function getYouTubeEmbedUrl(url){
+    if(!url) return null;
+    const id=extractYouTubeID(url);
+    if(id) return `https://www.youtube.com/embed/${id}`;
+    if(url.includes('/embed/')) return url;
+    return null;
+}
+function openVideoModal(id,e){
+    if(e)e.stopPropagation();
+    const p=properties.find(p=>p.id===id);
+    if(!p)return;
+    currentVideoPropertyId=id;
+    const wrapper=document.getElementById('videoWrapper');
+    const url=p.videoUrl||'';
+    wrapper.innerHTML='';
+    if(!url){
+        wrapper.innerHTML='<p style="color:#333;text-align:center;padding:40px;">No video available</p>';
     } else {
-        wrapper.innerHTML = '<p style="color:#333;text-align:center;padding:40px;">No video available for this property</p>';
+        const embedUrl=getYouTubeEmbedUrl(url);
+        if(embedUrl){
+            wrapper.innerHTML=`<iframe src="${embedUrl}" allowfullscreen frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>`;
+        } else if(url.startsWith('data:video')||/\.(mp4|webm|ogg|mov)$/i.test(url)){
+            wrapper.innerHTML=`<video src="${url}" controls style="width:100%;height:100%;"></video>`;
+        } else {
+            wrapper.innerHTML='<p style="color:#333;text-align:center;padding:40px;">Invalid video URL</p>';
+        }
     }
-    
-    document.getElementById('videoUrlInput').value = p.videoUrl || '';
+    document.getElementById('videoUrlInput').value=p.videoUrl||'';
     document.getElementById('videoModal').classList.add('active');
 }
-
 function closeVideoModal(){
     document.getElementById('videoModal').classList.remove('active');
-    document.getElementById('videoWrapper').innerHTML = '';
+    document.getElementById('videoWrapper').innerHTML='';
 }
-
 function updateVideo(){
-    const newUrl = document.getElementById('videoUrlInput').value.trim();
+    const newUrl=document.getElementById('videoUrlInput').value.trim();
     if(!currentVideoPropertyId) return;
-    
-    properties = properties.map(p => {
-        if(p.id === currentVideoPropertyId){
-            p.videoUrl = newUrl;
-            p.timerUpdatedAt = new Date().toISOString(); // Move to top
-        }
+    properties=properties.map(p=>{
+        if(p.id===currentVideoPropertyId){p.videoUrl=newUrl;p.timerUpdatedAt=new Date().toISOString();}
         return p;
     });
-    localStorage.setItem('properties', JSON.stringify(properties));
-    
-    // Update video display
-    const wrapper = document.getElementById('videoWrapper');
-    if(newUrl.includes('youtube.com') || newUrl.includes('youtu.be')){
-        let embedUrl = newUrl;
-        if(newUrl.includes('watch?v=')){
-            embedUrl = newUrl.replace('watch?v=', 'embed/');
-        } else if(newUrl.includes('youtu.be/')){
-            embedUrl = newUrl.replace('youtu.be/', 'youtube.com/embed/');
+    localStorage.setItem('properties',JSON.stringify(properties));
+    const wrapper=document.getElementById('videoWrapper');
+    wrapper.innerHTML='';
+    if(!newUrl){
+        wrapper.innerHTML='<p style="color:#333;text-align:center;padding:40px;">No video</p>';
+    } else {
+        const embedUrl=getYouTubeEmbedUrl(newUrl);
+        if(embedUrl){
+            wrapper.innerHTML=`<iframe src="${embedUrl}" allowfullscreen frameborder="0"></iframe>`;
+        } else {
+            wrapper.innerHTML=`<video src="${newUrl}" controls style="width:100%;height:100%;"></video>`;
         }
-        wrapper.innerHTML = `<iframe src="${embedUrl}" allowfullscreen></iframe>`;
-    } else if(newUrl){
-        wrapper.innerHTML = `<video src="${newUrl}" controls style="width:100%;height:100%;"></video>`;
     }
     showToast('Video updated!');
-    applyFilters(); // Refresh to show updated position
+    applyFilters();
 }
 
-// ===== SCREENSHOT FUNCTION =====
-function takeScreenshot(id, e){
-    if(e) e.stopPropagation();
-    const card = e ? e.closest('.property-card') : null;
-    if(!card) return;
-    
-    // Use html2canvas if available, otherwise fallback
-    if(typeof html2canvas !== 'undefined'){
-        html2canvas(card, {
-            scale: 1.5,
-            backgroundColor: '#ffffff',
-            logging: false,
-            allowTaint: false,
-            useCORS: true
-        }).then(canvas => {
-            const imgData = canvas.toDataURL('image/png');
-            const preview = document.getElementById('screenshotImage');
-            preview.src = imgData;
+// ===== SCREENSHOT =====
+function takeScreenshot(id,e){
+    if(e)e.stopPropagation();
+    const card=e?e.closest('.property-card'):null;
+    if(!card)return;
+    if(typeof html2canvas!=='undefined'){
+        html2canvas(card,{scale:1.5,backgroundColor:'#ffffff',logging:false,useCORS:true}).then(canvas=>{
+            const imgData=canvas.toDataURL('image/png');
+            document.getElementById('screenshotImage').src=imgData;
             document.getElementById('screenshotPreview').classList.add('active');
-        }).catch(() => {
-            fallbackScreenshot(card);
-        });
+        }).catch(()=>showToast('Screenshot failed'));
     } else {
-        fallbackScreenshot(card);
+        showToast('Screenshot library loading...');
     }
 }
-
-function fallbackScreenshot(card){
-    // Simple fallback - just show message
-    showToast('Screenshot feature requires html2canvas library');
-    // You could implement a simpler DOM-based screenshot here
-}
-
-// Load html2canvas dynamically
 function loadHtml2Canvas(){
-    if(typeof html2canvas !== 'undefined') return;
-    const script = document.createElement('script');
-    script.src = 'https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js';
-    script.onload = () => console.log('html2canvas loaded');
-    document.head.appendChild(script);
+    if(typeof html2canvas!=='undefined')return;
+    const s=document.createElement('script');
+    s.src='https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js';
+    document.head.appendChild(s);
 }
 loadHtml2Canvas();
 
-// ===== COUNTDOWN TIMER =====
+// ===== COUNTDOWN =====
 let countdownInterval=null;
-
 function getCountdownStr(availableFrom){
     if(!availableFrom) return null;
     const now=new Date().getTime();
@@ -1347,33 +1416,29 @@ function getCountdownStr(availableFrom){
     const mins=Math.floor((diff%(1000*60*60))/(1000*60));
     const secs=Math.floor((diff%(1000*60))/1000);
     let str='';
-    if(days>0) str+=days+'d ';
+    if(days>0)str+=days+'d ';
     str+=String(hours).padStart(2,'0')+'h '+String(mins).padStart(2,'0')+'m '+String(secs).padStart(2,'0')+'s';
-    const urgent=diff<(24*60*60*1000);
-    return{str,urgent,available:false};
+    return{str,urgent:diff<(24*60*60*1000),available:false};
 }
-
 function startCountdownTicker(){
     if(countdownInterval) clearInterval(countdownInterval);
     countdownInterval=setInterval(()=>{
-        const countdowns=document.querySelectorAll('.countdown[data-from]');
-        countdowns.forEach(el=>{
-            const from=el.getAttribute('data-from');
-            const result=getCountdownStr(from);
+        document.querySelectorAll('.countdown[data-from]').forEach(el=>{
+            const result=getCountdownStr(el.getAttribute('data-from'));
             if(result){
                 el.textContent=result.str;
                 const badge=el.closest('.timer-badge');
                 if(badge){
                     badge.classList.remove('urgent','available');
-                    if(result.available) badge.classList.add('available');
-                    else if(result.urgent) badge.classList.add('urgent');
+                    if(result.available)badge.classList.add('available');
+                    else if(result.urgent)badge.classList.add('urgent');
                 }
             }
         });
     },1000);
 }
 
-// ===== TIMER EDIT MODAL =====
+// ===== TIMER MODAL =====
 function openTimerModal(id,e){
     if(e)e.stopPropagation();
     const p=properties.find(p=>p.id===id);
@@ -1383,8 +1448,7 @@ function openTimerModal(id,e){
     document.getElementById('timerAvailableText').value=p.availableIn||'';
     if(p.availableFrom){
         const d=new Date(p.availableFrom);
-        const local=new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,16);
-        document.getElementById('timerAvailableDate').value=local;
+        document.getElementById('timerAvailableDate').value=new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,16);
     }else{
         document.getElementById('timerAvailableDate').value='';
     }
@@ -1393,27 +1457,13 @@ function openTimerModal(id,e){
 function closeTimerModal(){document.getElementById('timerEditModal').classList.remove('active')}
 function saveTimerUpdate(){
     const id=parseInt(document.getElementById('timerPropertyId').value);
-    const newStatus=document.getElementById('timerStatus').value;
-    const newText=document.getElementById('timerAvailableText').value;
-    const newDate=document.getElementById('timerAvailableDate').value;
-    const nowISO = new Date().toISOString();
+    const nowISO=new Date().toISOString();
     properties=properties.map(p=>{
-        if(p.id===id){
-            return{
-                ...p,
-                propertyStatus:newStatus,
-                availableIn:newText,
-                availableFrom:newDate?new Date(newDate).toISOString():'',
-                timerUpdatedAt:nowISO,
-                createdAt:nowISO // Top par lane ke liye createdAt update
-            };
-        }
+        if(p.id===id){return{...p,propertyStatus:document.getElementById('timerStatus').value,availableIn:document.getElementById('timerAvailableText').value,availableFrom:document.getElementById('timerAvailableDate').value?new Date(document.getElementById('timerAvailableDate').value).toISOString():'',timerUpdatedAt:nowISO,createdAt:nowISO};}
         return p;
     });
     localStorage.setItem('properties',JSON.stringify(properties));
-    closeTimerModal();
-    applyFilters();
-    showToast('Timer & status updated! Property top par aa gayi.');
+    closeTimerModal();applyFilters();showToast('Timer updated!');
 }
 
 // ===== ADMIN ACTIONS =====
@@ -1421,23 +1471,23 @@ function approveProperty(id){
     if(!currentUser||currentUser.type!=='admin')return;
     properties=properties.map(p=>p.id===id?{...p,status:'approved'}:p);
     localStorage.setItem('properties',JSON.stringify(properties));
-    applyFilters(); showToast('Property approved!');
+    applyFilters();showToast('Property approved!');
 }
 function changePropertyStatus(id){
-    let p=properties.find(p=>p.id===id);
     const arr=['rent','sale','under-construction','sold-out'];
+    const p=properties.find(p=>p.id===id);
     const next=arr[(arr.indexOf(p.propertyStatus)+1)%4];
-    const nowT=new Date().toISOString();
-    properties=properties.map(p=>p.id===id?{...p,propertyStatus:next,timerUpdatedAt:nowT,createdAt:nowT}:p);
+    const now=new Date().toISOString();
+    properties=properties.map(p=>p.id===id?{...p,propertyStatus:next,timerUpdatedAt:now,createdAt:now}:p);
     localStorage.setItem('properties',JSON.stringify(properties));
-    applyFilters(); showToast('Status: '+next+' - Top par aa gayi!');
+    applyFilters();showToast('Status: '+next);
 }
 function deleteProperty(id){
     if(!currentUser||currentUser.type!=='admin')return;
     if(confirm('Delete this property?')){
         properties=properties.filter(p=>p.id!==id);
         localStorage.setItem('properties',JSON.stringify(properties));
-        applyFilters(); showToast('Property deleted');
+        applyFilters();showToast('Property deleted');
     }
 }
 function openEditModal(id){
@@ -1464,7 +1514,7 @@ function openEditModal(id){
             <div class="edit-form-group"><label>Description</label><textarea id="editDescription" rows="3">${p.description||''}</textarea></div>
             <div class="edit-form-group"><label>WhatsApp</label><input type="text" id="editWhatsapp" value="${p.contact?.whatsapp||''}"></div>
             <div class="edit-form-group"><label>Phone</label><input type="text" id="editPhone" value="${p.contact?.phone||''}"></div>
-            <div class="edit-form-group"><label>Available In</label><input type="text" id="editAvailableIn" value="${p.availableIn||''}" placeholder="e.g. 1 day"></div>
+            <div class="edit-form-group"><label>Available In</label><input type="text" id="editAvailableIn" value="${p.availableIn||''}"></div>
             <button type="submit" class="save-edit-btn">Save Changes</button>
         </form>`;
     document.getElementById('editModal').classList.add('active');
@@ -1486,55 +1536,38 @@ function savePropertyEdit(id){
     p.availableIn=document.getElementById('editAvailableIn').value;
     p.timerUpdatedAt=new Date().toISOString();
     localStorage.setItem('properties',JSON.stringify(properties));
-    closeEditModal(); applyFilters(); showToast('Property updated!');
+    closeEditModal();applyFilters();showToast('Property updated!');
 }
 function closeEditModal(){document.getElementById('editModal').classList.remove('active')}
 
 // ===== DISPLAY =====
-function getStatusText(s){
-    return{rent:'For Rent',sale:'For Sale','under-construction':'Under Construction','sold-out':'Sold Out'}[s]||s;
-}
+function getStatusText(s){return{rent:'For Rent',sale:'For Sale','under-construction':'Under Construction','sold-out':'Sold Out'}[s]||s}
 function formatDate(d){
     const diff=Math.ceil((new Date()-new Date(d))/(1000*60*60*24));
-    if(diff<=1)return'Today';
-    if(diff===2)return'Yesterday';
-    return diff+' days ago';
+    if(diff<=1)return'Today';if(diff===2)return'Yesterday';return diff+' days ago';
 }
 
-// ===== PERFORMANCE: Infinite scroll / pagination for 1000+ properties =====
+// Pagination
 const PAGE_SIZE=20;
-let _currentList=[];
-let _currentPage=0;
-let _loadingMore=false;
-
+let _currentList=[],_currentPage=0,_loadingMore=false;
 function sortProperties(list){
     return list.sort((a,b)=>{
         const cA=new Date(a.createdAt||0).getTime();
         const cB=new Date(b.createdAt||0).getTime();
-        if(cB!==cA) return cB-cA;
-        const tA=new Date(a.timerUpdatedAt||a.createdAt||0).getTime();
-        const tB=new Date(b.timerUpdatedAt||b.createdAt||0).getTime();
-        return tB-tA;
+        if(cB!==cA)return cB-cA;
+        return new Date(b.timerUpdatedAt||0).getTime()-new Date(a.timerUpdatedAt||0).getTime();
     });
 }
-
 function displayProperties(list){
-    let grid=document.getElementById('propertiesGrid');
+    const grid=document.getElementById('propertiesGrid');
     if(list.length===0){
         grid.innerHTML=`<div class="no-results"><i class="fas fa-search"></i><h3>No properties found</h3><p>Try adjusting your filters</p></div>`;
-        _currentList=[];_currentPage=0;
-        removeLoadMoreBtn();
-        return;
+        _currentList=[];_currentPage=0;removeLoadMoreBtn();return;
     }
-    _currentList=sortProperties(list);
-    _currentPage=0;
-    grid.innerHTML='';
-    renderNextPage();
-    setupInfiniteScroll();
+    _currentList=sortProperties(list);_currentPage=0;grid.innerHTML='';renderNextPage();setupInfiniteScroll();
 }
-
 function renderNextPage(){
-    if(_loadingMore) return;
+    if(_loadingMore)return;
     const grid=document.getElementById('propertiesGrid');
     const start=_currentPage*PAGE_SIZE;
     const end=Math.min(start+PAGE_SIZE,_currentList.length);
@@ -1542,120 +1575,88 @@ function renderNextPage(){
     _loadingMore=true;
     const slice=_currentList.slice(start,end);
     const fragment=document.createDocumentFragment();
-    slice.forEach(p=>{
-        const div=document.createElement('div');
-        div.innerHTML=buildPropertyCardHTML(p);
-        fragment.appendChild(div.firstElementChild);
-    });
-    grid.appendChild(fragment);
-    _currentPage++;
-    _loadingMore=false;
-    updateLoadMoreBtn();
+    slice.forEach(p=>{const div=document.createElement('div');div.innerHTML=buildPropertyCardHTML(p);fragment.appendChild(div.firstElementChild);});
+    grid.appendChild(fragment);_currentPage++;_loadingMore=false;updateLoadMoreBtn();
 }
-
 function updateLoadMoreBtn(){
     removeLoadMoreBtn();
     const remaining=_currentList.length-(_currentPage*PAGE_SIZE);
-    if(remaining<=0) return;
+    if(remaining<=0)return;
     const grid=document.getElementById('propertiesGrid');
     const btn=document.createElement('div');
-    btn.id='loadMoreBtn';
-    btn.style.cssText='grid-column:1/-1;text-align:center;padding:20px';
+    btn.id='loadMoreBtn';btn.style.cssText='grid-column:1/-1;text-align:center;padding:20px';
     btn.innerHTML=`<button onclick="renderNextPage()" style="padding:12px 32px;background:var(--primary);border:none;border-radius:30px;font-weight:700;cursor:pointer;font-size:14px">Load More (${remaining} remaining)</button>`;
     grid.appendChild(btn);
 }
-
-function removeLoadMoreBtn(){
-    const btn=document.getElementById('loadMoreBtn');
-    if(btn) btn.remove();
-}
-
+function removeLoadMoreBtn(){const btn=document.getElementById('loadMoreBtn');if(btn)btn.remove();}
 let _scrollObserver=null;
 function setupInfiniteScroll(){
-    if(_scrollObserver) _scrollObserver.disconnect();
-    _scrollObserver=new IntersectionObserver((entries)=>{
-        if(entries[0].isIntersecting) renderNextPage();
-    },{threshold:0.1});
-    setTimeout(()=>{
-        const btn=document.getElementById('loadMoreBtn');
-        if(btn) _scrollObserver.observe(btn);
-    },100);
+    if(_scrollObserver)_scrollObserver.disconnect();
+    _scrollObserver=new IntersectionObserver(entries=>{if(entries[0].isIntersecting)renderNextPage();},{threshold:0.1});
+    setTimeout(()=>{const btn=document.getElementById('loadMoreBtn');if(btn)_scrollObserver.observe(btn);},100);
 }
 
 function buildPropertyCardHTML(p){
     const fallback=`data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25'%3E%3Crect width='100%25' height='100%25' fill='%23f0f0f0'/%3E%3Ctext x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23aaa' font-family='Arial' font-size='14'%3ENo Image%3C/text%3E%3C/svg%3E`;
-    const imgs=p.images||[];
-    const lbl=p.imageLabels||{};
-    const roomIcons={'Balcony':'🌇','Living Room':'🛋️','Master Bedroom':'🛏️','Kitchen':'🍳','Bathroom':'🚿','View':'🌆','Pool':'🏊','Garden':'🌿','Dining':'🍽️','Bedroom 1':'🛏️','Bedroom 2':'🛏️'};
-    const imgTag=(i,label)=>{
-        const icon=roomIcons[label]||'📷';
-        return`<div class="img"><img src="${imgs[i]||fallback}" loading="lazy" onerror="this.src='${fallback}'"><div class="label">${icon} ${label||'Room'}</div></div>`;
-    };
+    const imgs=p.images||[];const lbl=p.imageLabels||{};
+    const roomIcons={'Balcony':'🌇','Living Room':'🛋️','Master Bedroom':'🛏️','Kitchen':'🍳','Bathroom':'🚿','View':'🌆','Pool':'🏊','Garden':'🌿'};
+    const imgTag=(i,label)=>`<div class="img"><img src="${imgs[i]||fallback}" loading="lazy" onerror="this.src='${fallback}'"><div class="label">${roomIcons[label]||'📷'} ${label||'Room'}</div></div>`;
     const priceDisplay=`AED ${p.price.toLocaleString()}`;
     const rentalSuffix=p.rentalType&&p.rentalType!=='sale'?` / ${p.rentalType}`:'';
     let timerBadgeHTML='';
     if(p.availableFrom){
         const result=getCountdownStr(p.availableFrom);
-        if(result){
-            const extraClass=result.available?'available':result.urgent?'urgent':'';
-            timerBadgeHTML=`<span class="timer-badge ${extraClass}"><i class="fas fa-clock timer-icon"></i> <span class="countdown" data-from="${p.availableFrom}">${result.str}</span></span>`;
-        }
+        if(result){const extraClass=result.available?'available':result.urgent?'urgent':'';timerBadgeHTML=`<span class="timer-badge ${extraClass}"><i class="fas fa-clock timer-icon"></i> <span class="countdown" data-from="${p.availableFrom}">${result.str}</span></span>`;}
     }else if(p.availableIn){
         timerBadgeHTML=`<span class="timer-badge"><i class="fas fa-clock timer-icon"></i> Available in <span class="countdown">${p.availableIn}</span></span>`;
     }
-    const timerEditBtn=currentUser?.type==='admin'
-        ?`<button class="status-btn" onclick="openTimerModal(${p.id},event)" title="Edit Timer & Status"><i class="fas fa-clock"></i> Timer</button>`
-        :'';
-    
-    // Format phone numbers for clickable links
-    const whatsappLink = p.contact?.whatsapp ? `https://wa.me/${p.contact.whatsapp.replace(/\D/g,'')}` : '#';
-    const phoneLink = p.contact?.phone ? `tel:${p.contact.phone.replace(/\D/g,'')}` : '#';
-    
+    const timerEditBtn=currentUser?.type==='admin'?`<button class="status-btn" onclick="openTimerModal(${p.id},event)" title="Edit Timer"><i class="fas fa-clock"></i> Timer</button>`:'';
+    const whatsappLink=p.contact?.whatsapp?`https://wa.me/${p.contact.whatsapp.replace(/\D/g,'')}`:'#';
+    const phoneLink=p.contact?.phone?`tel:${p.contact.phone.replace(/\D/g,'')}`:'#';
     return`<div class="property-card" onclick="showPropertyDetails(${p.id})">
-            <div class="card-header"><h1>Users Properties UAE</h1><p>Profile Code: ${p.profileCode||'—'}</p></div>
-            <div class="card-badges">
-                <span class="status-badge ${p.propertyStatus}">${getStatusText(p.propertyStatus)}</span>
-                ${timerBadgeHTML}
-                <span class="date-badge"><i class="fas fa-calendar-alt"></i> ${formatDate(p.createdAt)}</span>
+        <div class="card-header"><h1>Users Properties UAE</h1><p>Profile Code: ${p.profileCode||'—'}</p></div>
+        <div class="card-badges">
+            <span class="status-badge ${p.propertyStatus}">${getStatusText(p.propertyStatus)}</span>
+            ${timerBadgeHTML}
+            <span class="date-badge"><i class="fas fa-calendar-alt"></i> ${formatDate(p.createdAt)}</span>
+        </div>
+        <div class="img-grid">${imgTag(0,lbl.main||'Balcony')}${imgTag(1,lbl.second||'Master Bedroom')}${imgTag(2,lbl.third||'Kitchen')}${imgTag(3,lbl.fourth||'Living Room')}${imgTag(4,lbl.fifth||'Bathroom')}${imgTag(5,lbl.sixth||'View')}</div>
+        <div class="price-row"><div class="price">${priceDisplay}${rentalSuffix}</div><div class="title">${p.title||''}</div></div>
+        <div class="location-info">
+            <div class="location-item"><i class="fas fa-city"></i><span><strong>City:</strong> ${p.city}</span></div>
+            <div class="location-item"><i class="fas fa-map-marker-alt"></i><span><strong>Area:</strong> ${p.area}</span></div>
+            ${p.subArea?`<div class="location-item"><i class="fas fa-map-pin"></i><span><strong>Sub Area:</strong> ${p.subArea}</span></div>`:''}
+        </div>
+        <div class="info-grid">
+            <div class="info-box"><b>Type</b>${p.type}</div>
+            <div class="info-box"><b>Size</b>${p.areaSize} Sq Ft</div>
+            <div class="info-box"><b>Profile</b>${p.profileCode||'—'}</div>
+        </div>
+        <div class="features">
+            ${p.amenities?.balcony==='yes'?'<div class="feature"><i class="fa fa-building"></i> Balcony</div>':''}
+            ${p.amenities?.window==='yes'?'<div class="feature"><i class="fa fa-window-maximize"></i> Window</div>':''}
+            ${p.bedrooms>0?`<div class="feature"><i class="fa fa-bed"></i> ${p.bedrooms} Bed</div>`:''}
+            <div class="feature"><i class="fa fa-bath"></i> ${p.bathrooms} Bath</div>
+        </div>
+        <div class="contact">
+            <div class="numbers">
+                <div onclick="event.stopPropagation(); window.open('${whatsappLink}','_blank')"><i class="fab fa-whatsapp"></i> ${p.contact?.whatsapp||'—'}</div>
+                <div onclick="event.stopPropagation(); window.location.href='${phoneLink}'"><i class="fas fa-phone"></i> ${p.contact?.phone||'—'}</div>
             </div>
-            <div class="grid-main">${imgTag(0,lbl.main||'Balcony')}${imgTag(1,lbl.second||'Master Bedroom')}</div>
-            <div class="grid-bottom">${imgTag(2,lbl.third||'Kitchen')}<div class="right-column">${imgTag(3,lbl.fourth||'Living Room')}${imgTag(4,lbl.fifth||'Bathroom')}${imgTag(5,lbl.sixth||'View')}</div></div>
-            <div class="price-row"><div class="price">${priceDisplay}${rentalSuffix}</div><div class="title">${p.title||''}</div></div>
-            <div class="location-info">
-                <div class="location-item"><i class="fas fa-city"></i><span><strong>City:</strong> ${p.city}</span></div>
-                <div class="location-item"><i class="fas fa-map-marker-alt"></i><span><strong>Area:</strong> ${p.area}</span></div>
-                ${p.subArea?`<div class="location-item"><i class="fas fa-map-pin"></i><span><strong>Sub Area:</strong> ${p.subArea}</span></div>`:''}
+            <div class="btns">
+                <button class="btn video-btn" onclick="event.stopPropagation(); openVideoModal(${p.id},event)"><i class="fas fa-video"></i> Video</button>
+                <button class="btn download-btn" onclick="event.stopPropagation(); downloadPropertyPDF(${p.id})"><i class="fas fa-download"></i> PDF</button>
+                <button class="btn screenshot-btn" onclick="event.stopPropagation(); takeScreenshot(${p.id},event)"><i class="fas fa-camera"></i> Screenshot</button>
+                ${currentUser?.type==='admin'?`<button class="btn edit-btn" onclick="event.stopPropagation(); openEditModal(${p.id})"><i class="fas fa-edit"></i> Edit</button>`:''}
             </div>
-            <div class="info-grid">
-                <div class="info-box"><b>Type</b>${p.type}</div>
-                <div class="info-box"><b>Size</b>${p.areaSize} Sq Ft</div>
-                <div class="info-box"><b>Profile</b>${p.profileCode||'—'}</div>
-            </div>
-            <div class="features">
-                ${p.amenities?.balcony==='yes'?'<div class="feature"><i class="fa fa-building"></i> Balcony</div>':''}
-                ${p.amenities?.window==='yes'?'<div class="feature"><i class="fa fa-window-maximize"></i> Window</div>':''}
-                ${p.bedrooms>0?`<div class="feature"><i class="fa fa-bed"></i> ${p.bedrooms} Bed`+`</div>`:''}
-                <div class="feature"><i class="fa fa-bath"></i> ${p.bathrooms} Bath</div>
-            </div>
-            <div class="contact">
-                <div class="numbers">
-                    <div onclick="event.stopPropagation(); window.open('${whatsappLink}', '_blank')"><i class="fab fa-whatsapp"></i> ${p.contact?.whatsapp||'—'}</div>
-                    <div onclick="event.stopPropagation(); window.location.href='${phoneLink}'"><i class="fas fa-phone"></i> ${p.contact?.phone||'—'}</div>
-                </div>
-                <div class="btns">
-                    <button class="btn video-btn" onclick="event.stopPropagation(); openVideoModal(${p.id}, event)"><i class="fas fa-video"></i> Video</button>
-                    <button class="btn download-btn" onclick="event.stopPropagation(); downloadPropertyPDF(${p.id})"><i class="fas fa-download"></i> PDF</button>
-                    <button class="btn screenshot-btn" onclick="event.stopPropagation(); takeScreenshot(${p.id}, event)"><i class="fas fa-camera"></i> Screenshot</button>
-                    ${currentUser?.type==='admin'?`<button class="btn edit-btn" onclick="event.stopPropagation(); openEditModal(${p.id})"><i class="fas fa-edit"></i> Edit</button>`:''}
-                </div>
-                ${currentUser?.type==='admin'?`<div class="admin-actions">
-                    ${p.status==='pending'?`<button class="approve-btn" onclick="event.stopPropagation(); approveProperty(${p.id})"><i class="fas fa-check"></i> Approve</button>`:''}
-                    ${timerEditBtn}
-                    <button class="status-btn" onclick="event.stopPropagation(); changePropertyStatus(${p.id})"><i class="fas fa-sync-alt"></i> Status</button>
-                    <button class="delete-btn" onclick="event.stopPropagation(); deleteProperty(${p.id})"><i class="fas fa-trash"></i> Delete</button>
-                </div>`:''}
-            </div>
-        </div>`;
+            ${currentUser?.type==='admin'?`<div class="admin-actions">
+                ${p.status==='pending'?`<button class="approve-btn" onclick="event.stopPropagation(); approveProperty(${p.id})"><i class="fas fa-check"></i> Approve</button>`:''}
+                ${timerEditBtn}
+                <button class="status-btn" onclick="event.stopPropagation(); changePropertyStatus(${p.id})"><i class="fas fa-sync-alt"></i> Status</button>
+                <button class="delete-btn" onclick="event.stopPropagation(); deleteProperty(${p.id})"><i class="fas fa-trash"></i> Delete</button>
+            </div>`:''}
+        </div>
+    </div>`;
 }
 
 // ===== FILTERS =====
@@ -1669,31 +1670,30 @@ function applyFilters(){
     const propertyStatus=document.querySelector('input[name="propertyStatus"]:checked')?.value;
     const rentalDuration=document.querySelector('input[name="rentalDuration"]:checked')?.value;
     const searchTerm=document.getElementById('searchInput').value.toLowerCase();
-    
-    if(city) filtered=filtered.filter(p=>p.city===city);
-    if(area) filtered=filtered.filter(p=>p.area===area);
-    if(subArea) filtered=filtered.filter(p=>p.subArea===subArea);
-    if(minPrice) filtered=filtered.filter(p=>p.price>=minPrice);
-    if(maxPrice) filtered=filtered.filter(p=>p.price<=maxPrice);
-    if(propertyStatus) filtered=filtered.filter(p=>p.propertyStatus===propertyStatus);
-    if(rentalDuration) filtered=filtered.filter(p=>p.rentalType===rentalDuration);
+    if(city)filtered=filtered.filter(p=>p.city===city);
+    if(area)filtered=filtered.filter(p=>p.area===area);
+    if(subArea)filtered=filtered.filter(p=>p.subArea===subArea);
+    if(minPrice)filtered=filtered.filter(p=>p.price>=minPrice);
+    if(maxPrice)filtered=filtered.filter(p=>p.price<=maxPrice);
+    if(propertyStatus)filtered=filtered.filter(p=>p.propertyStatus===propertyStatus);
+    if(rentalDuration)filtered=filtered.filter(p=>p.rentalType===rentalDuration);
     const typeChecks=document.querySelectorAll('#propertyTypeFilters input:checked');
     if(typeChecks.length>0){const sel=Array.from(typeChecks).map(c=>c.value);filtered=filtered.filter(p=>sel.includes(p.type));}
     ['balcony','attachedWashroom','window','commonWashroom','fullClosed'].forEach(a=>{
         const cb=document.querySelector(`.filter-options input[value="${a}"]`);
-        if(cb?.checked) filtered=filtered.filter(p=>p.amenities?.[a]==='yes');
+        if(cb?.checked)filtered=filtered.filter(p=>p.amenities?.[a]==='yes');
     });
     if(searchTerm){
         filtered=filtered.filter(p=>
-            (p.title||'').toLowerCase().includes(searchTerm) ||
-            (p.description||'').toLowerCase().includes(searchTerm) ||
-            (p.area||'').toLowerCase().includes(searchTerm) ||
-            (p.subArea||'').toLowerCase().includes(searchTerm) ||
-            (p.city||'').toLowerCase().includes(searchTerm) ||
-            (p.profileCode||'').toLowerCase().includes(searchTerm) // Search by profile code
+            (p.title||'').toLowerCase().includes(searchTerm)||
+            (p.description||'').toLowerCase().includes(searchTerm)||
+            (p.area||'').toLowerCase().includes(searchTerm)||
+            (p.subArea||'').toLowerCase().includes(searchTerm)||
+            (p.city||'').toLowerCase().includes(searchTerm)||
+            (p.profileCode||'').toLowerCase().includes(searchTerm)
         );
     }
-    if(!currentUser||currentUser.type!=='admin') filtered=filtered.filter(p=>p.status==='approved');
+    if(!currentUser||currentUser.type!=='admin')filtered=filtered.filter(p=>p.status==='approved');
     displayProperties(filtered);
 }
 function loadProperties(){applyFilters();}
@@ -1710,7 +1710,7 @@ function clearAllFilters(){
     const rd=document.querySelector('input[name="rentalDuration"][value=""]');if(rd)rd.checked=true;
     document.querySelectorAll('.filter-options input[type="checkbox"]').forEach(c=>c.checked=false);
     document.getElementById('searchInput').value='';
-    applyFilters(); showToast('Filters cleared');
+    applyFilters();showToast('Filters cleared');
 }
 
 // ===== DETAIL MODAL =====
@@ -1723,19 +1723,15 @@ function showPropertyDetails(id){
     const fallback=`data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25'%3E%3Crect width='100%25' height='100%25' fill='%23f0f0f0'/%3E%3Ctext x='50%25' y='50%25' text-anchor='middle' dy='.3em' fill='%23aaa'%3ENo Image%3C/text%3E%3C/svg%3E`;
     gallery.innerHTML=`
         <div class="main-image"><img src="${p.images[0]||fallback}" id="mainModalImage"></div>
-        <div class="thumbnail-grid">
-            ${p.images.map((img,i)=>`<div class="thumbnail ${i===0?'active':''}" onclick="changeModalImage('${img||fallback}',this)"><img src="${img||fallback}"></div>`).join('')}
-        </div>`;
+        <div class="thumbnail-grid">${p.images.map((img,i)=>`<div class="thumbnail ${i===0?'active':''}" onclick="changeModalImage('${img||fallback}',this)"><img src="${img||fallback}"></div>`).join('')}</div>`;
     const amenities=[];
     if(p.amenities?.balcony==='yes')amenities.push('Balcony');
     if(p.amenities?.attachedWashroom==='yes')amenities.push('Attached Washroom');
     if(p.amenities?.window==='yes')amenities.push('Window');
     if(p.amenities?.commonWashroom==='yes')amenities.push('Common Washroom');
     if(p.amenities?.fullClosed==='yes')amenities.push('Full Closed');
-    
-    const whatsappLink = p.contact?.whatsapp ? `https://wa.me/${p.contact.whatsapp.replace(/\D/g,'')}` : '#';
-    const phoneLink = p.contact?.phone ? `tel:${p.contact.phone.replace(/\D/g,'')}` : '#';
-    
+    const whatsappLink=p.contact?.whatsapp?`https://wa.me/${p.contact.whatsapp.replace(/\D/g,'')}`:'#';
+    const phoneLink=p.contact?.phone?`tel:${p.contact.phone.replace(/\D/g,'')}`:'#';
     details.innerHTML=`
         <h2 class="modal-title">${p.title||''}</h2>
         <div class="modal-location"><i class="fas fa-map-marker-alt"></i> ${p.subArea?p.subArea+', ':''}${p.area}, ${p.city} | Code: ${p.profileCode}</div>
@@ -1744,7 +1740,6 @@ function showPropertyDetails(id){
             <div class="spec-item"><i class="fas fa-bed"></i> ${p.bedrooms} Beds</div>
             <div class="spec-item"><i class="fas fa-bath"></i> ${p.bathrooms} Baths</div>
             <div class="spec-item"><i class="fas fa-vector-square"></i> ${p.areaSize} sq ft</div>
-            <div class="spec-item"><i class="fas fa-calendar-alt"></i> ${p.vacancy||3}/3 Vacancies</div>
         </div>
         <div class="modal-description">${p.description||''}</div>
         <h3 style="color:var(--primary);margin-bottom:1rem;">Amenities</h3>
@@ -1768,460 +1763,151 @@ function changeModalImage(src,el){
     el.classList.add('active');
 }
 function closeModal(){document.getElementById('propertyModal').classList.remove('active')}
-// ===== SHARE PROPERTY - SOCIAL MEDIA MODAL =====
-let _sharePropertyId = null;
-let _shareText = '';
-let _sharePdfBlob = null;
 
+// ===== SHARE =====
+let _sharePropertyId=null,_shareText='',_sharePdfBlob=null,_sharePlatforms=[];
 function buildShareText(p){
     const statusMap={rent:'For Rent',sale:'For Sale','under-construction':'Under Construction','sold-out':'Sold Out'};
     const rentalMap={hourly:'Per Hour',daily:'Per Day',monthly:'Monthly',yearly:'Yearly',sale:'For Sale'};
     const amenList=[];
-    if(p.amenities?.balcony==='yes') amenList.push('Balcony');
-    if(p.amenities?.attachedWashroom==='yes') amenList.push('Attached Washroom');
-    if(p.amenities?.window==='yes') amenList.push('Window');
-    if(p.amenities?.commonWashroom==='yes') amenList.push('Common Washroom');
-    if(p.amenities?.fullClosed==='yes') amenList.push('Full Closed');
-    const lines=[
-        '🏢 *USERS PROPERTIES UAE*',
-        '📌 Code: '+(p.profileCode||'—'),
-        '',
-        '🏠 *'+(p.title||'Property')+'*',
-        '📍 '+(p.subArea?p.subArea+', ':'')+( p.area||'')+', '+(p.city||''),
-        '💰 AED '+(p.price||0).toLocaleString()+(p.rentalType&&p.rentalType!=='sale'?' / '+(rentalMap[p.rentalType]||p.rentalType):''),
-        '🏷️ '+(statusMap[p.propertyStatus]||p.propertyStatus||''),
-        '',
-        '📐 '+(p.type||'')+' | '+(p.areaSize||'')+' Sq Ft'+(p.bedrooms>0?' | '+p.bedrooms+' Bed':'')+' | '+(p.bathrooms||'')+' Bath',
-        amenList.length>0?'✨ '+amenList.join(', '):'',
-        p.availableIn?'⏰ Available In: '+p.availableIn:'',
-        '',
-        p.description?'📝 '+p.description:'',
-        '',
-        '📞 WA: '+(p.contact&&p.contact.whatsapp||'—'),
-        '📞 Ph: '+(p.contact&&p.contact.phone||'—'),
-        (p.locationLink&&p.locationLink!=='https://maps.google.com')?'📍 '+p.locationLink:'',
-        '',
-        '━━━━━━━━━━━━━━━━━━━━',
-        '🌐 UAE Properties Portal'
-    ];
-    return lines.filter(function(l){return l!==null&&l!==undefined&&l!=='';}).join('\n');
+    if(p.amenities?.balcony==='yes')amenList.push('Balcony');
+    if(p.amenities?.attachedWashroom==='yes')amenList.push('Attached Washroom');
+    if(p.amenities?.window==='yes')amenList.push('Window');
+    if(p.amenities?.commonWashroom==='yes')amenList.push('Common Washroom');
+    if(p.amenities?.fullClosed==='yes')amenList.push('Full Closed');
+    return['🏢 *USERS PROPERTIES UAE*','📌 Code: '+(p.profileCode||'—'),'','🏠 *'+(p.title||'')+'*','📍 '+(p.subArea?p.subArea+', ':'')+p.area+', '+p.city,'💰 AED '+(p.price||0).toLocaleString()+(p.rentalType&&p.rentalType!=='sale'?' / '+(rentalMap[p.rentalType]||p.rentalType):''),'🏷️ '+(statusMap[p.propertyStatus]||''),'','📐 '+(p.type||'')+' | '+(p.areaSize||'')+' Sq Ft'+(p.bedrooms>0?' | '+p.bedrooms+' Bed':'')+' | '+(p.bathrooms||'')+' Bath',amenList.length>0?'✨ '+amenList.join(', '):'',p.availableIn?'⏰ Available In: '+p.availableIn:'','',p.description?'📝 '+p.description:'','','📞 WA: '+(p.contact?.whatsapp||'—'),'📞 Ph: '+(p.contact?.phone||'—'),'','━━━━━━━━━━━━━━━━━━━━','🌐 UAE Properties Portal'].filter(l=>l!==null&&l!==undefined&&l!=='').join('\n');
 }
-
-var _sharePlatforms=[];
-
 async function shareProperty(id){
-    var p=properties.find(function(pr){return pr.id===id;});
-    if(!p) return;
-    _sharePropertyId=id;
-    _shareText=buildShareText(p);
-    _sharePdfBlob=null;
-    _sharePlatforms=[];
-
-    var enc=encodeURIComponent(_shareText);
-    var subj=encodeURIComponent('Property: '+(p.title||''));
-
+    const p=properties.find(pr=>pr.id===id);
+    if(!p)return;
+    _sharePropertyId=id;_shareText=buildShareText(p);_sharePdfBlob=null;
+    const enc=encodeURIComponent(_shareText);
+    const subj=encodeURIComponent('Property: '+(p.title||''));
     _sharePlatforms=[
-        {name:'WhatsApp',  cls:'whatsapp',  icon:'fab fa-whatsapp',
-         mobile:'whatsapp://send?text='+enc, web:'https://wa.me/?text='+enc},
-        {name:'Facebook',  cls:'facebook',  icon:'fab fa-facebook-f',
-         mobile:'fb://share?text='+enc, web:'https://www.facebook.com/sharer/sharer.php?quote='+enc},
-        {name:'Instagram', cls:'instagram', icon:'fab fa-instagram',
-         copyOpen:true, appScheme:'instagram://app',
-         copyMsg:'Instagram ke liye copy ho gayi! App khul rahi hai...'},
-        {name:'TikTok',    cls:'tiktok',    icon:'fab fa-tiktok',
-         copyOpen:true, appScheme:'tiktok://',
-         copyMsg:'TikTok ke liye copy ho gayi! App khul rahi hai...'},
-        {name:'Snapchat',  cls:'snapchat',  icon:'fab fa-snapchat-ghost',
-         copyOpen:true, appScheme:'snapchat://',
-         copyMsg:'Snapchat ke liye copy ho gayi! App khul rahi hai...'},
-        {name:'Twitter/X', cls:'twitter',   icon:'fab fa-twitter',
-         mobile:'twitter://post?message='+enc, web:'https://twitter.com/intent/tweet?text='+enc},
-        {name:'Telegram',  cls:'telegram',  icon:'fab fa-telegram-plane',
-         mobile:'tg://msg?text='+enc, web:'https://t.me/share/url?text='+enc},
-        {name:'LinkedIn',  cls:'linkedin',  icon:'fab fa-linkedin-in',
-         mobile:'linkedin://shareArticle?summary='+enc, web:'https://www.linkedin.com/sharing/share-offsite/?url=https://uaeproperties.com'},
-        {name:'Pinterest', cls:'pinterest', icon:'fab fa-pinterest-p',
-         mobile:'pinterest://pin/create/bookmarklet/?description='+enc, web:'https://pinterest.com/pin/create/button/?description='+enc},
-        {name:'Email',     cls:'email',     icon:'fas fa-envelope',
-         isEmail:true, subj:subj, body:enc},
-        {name:'SMS',       cls:'sms',       icon:'fas fa-sms',
-         isSms:true, body:enc},
-        {name:'Copy',      cls:'copy',      icon:'fas fa-copy',
-         onlyCopy:true, copyMsg:'Details copy ho gayi! Kisi bhi app mein paste karo.'},
+        {name:'WhatsApp',cls:'whatsapp',icon:'fab fa-whatsapp',mobile:'whatsapp://send?text='+enc,web:'https://wa.me/?text='+enc},
+        {name:'Facebook',cls:'facebook',icon:'fab fa-facebook-f',web:'https://www.facebook.com/sharer/sharer.php?quote='+enc},
+        {name:'Instagram',cls:'instagram',icon:'fab fa-instagram',copyOpen:true,appScheme:'instagram://app',copyMsg:'Instagram ke liye copy ho gayi!'},
+        {name:'TikTok',cls:'tiktok',icon:'fab fa-tiktok',copyOpen:true,appScheme:'tiktok://',copyMsg:'TikTok ke liye copy ho gayi!'},
+        {name:'Snapchat',cls:'snapchat',icon:'fab fa-snapchat-ghost',copyOpen:true,appScheme:'snapchat://',copyMsg:'Snapchat ke liye copy ho gayi!'},
+        {name:'Twitter/X',cls:'twitter',icon:'fab fa-twitter',web:'https://twitter.com/intent/tweet?text='+enc},
+        {name:'Telegram',cls:'telegram',icon:'fab fa-telegram-plane',web:'https://t.me/share/url?text='+enc},
+        {name:'LinkedIn',cls:'linkedin',icon:'fab fa-linkedin-in',web:'https://www.linkedin.com/sharing/share-offsite/?url=https://uaeproperties.com'},
+        {name:'Email',cls:'email',icon:'fas fa-envelope',isEmail:true,subj:subj,body:enc},
+        {name:'SMS',cls:'sms',icon:'fas fa-sms',isSms:true,body:enc},
+        {name:'Copy',cls:'copy',icon:'fas fa-copy',onlyCopy:true,copyMsg:'Details copy ho gayi!'},
     ];
-
     document.getElementById('sharePropName').textContent=p.title||'Property';
     document.getElementById('sharePdfStatus').textContent='PDF ban raha hai...';
     document.getElementById('sharePdfBtn').disabled=true;
     document.getElementById('sharePdfBtn').innerHTML='<i class="fas fa-spinner fa-spin"></i> Wait...';
-
-    var grid=document.getElementById('shareGrid');
-    var html='';
-    for(var i=0;i<_sharePlatforms.length;i++){
-        var pl=_sharePlatforms[i];
-        html+='<button class="share-item" onclick="doShare('+i+')">';
-        html+='<div class="share-icon '+pl.cls+'"><i class="'+pl.icon+'"></i></div>';
-        html+='<span class="share-label">'+pl.name+'</span>';
-        html+='</button>';
-    }
-    grid.innerHTML=html;
+    document.getElementById('shareGrid').innerHTML=_sharePlatforms.map((pl,i)=>`<button class="share-item" onclick="doShare(${i})"><div class="share-icon ${pl.cls}"><i class="${pl.icon}"></i></div><span class="share-label">${pl.name}</span></button>`).join('');
     document.getElementById('shareModal').classList.add('active');
-
-    buildSharePdf(p).then(function(blob){
+    buildSharePdf(p).then(blob=>{
         _sharePdfBlob=blob;
-        var cnt=p.images.filter(function(x){return x&&x.trim();}).length;
+        const cnt=p.images.filter(x=>x&&x.trim()).length;
         document.getElementById('sharePdfStatus').textContent=blob?cnt+' images ready':'Images nahi mili';
         document.getElementById('sharePdfBtn').disabled=false;
         document.getElementById('sharePdfBtn').innerHTML='<i class="fas fa-download"></i> Download PDF';
     });
 }
-
 function doShare(idx){
-    var pl=_sharePlatforms[idx];
-    if(!pl) return;
-
-    // Instagram / TikTok / Snapchat: copy text + open app
-    if(pl.copyOpen){
-        fallbackCopy(_shareText, pl.copyMsg||'Copy ho gayi!');
-        setTimeout(function(){
-            tryOpenApp(pl.appScheme);
-        }, 600);
-        return;
-    }
-
-    // Sirf copy
-    if(pl.onlyCopy){
-        fallbackCopy(_shareText, pl.copyMsg||'Copy ho gayi!');
-        return;
-    }
-
-    // Email
-    if(pl.isEmail){
-        window.location.href='mailto:?subject='+pl.subj+'&body='+pl.body;
-        return;
-    }
-
-    // SMS
-    if(pl.isSms){
-        var isIos=/iphone|ipad|ipod/i.test(navigator.userAgent);
-        window.location.href=(isIos?'sms:&body=':'sms:?body=')+pl.body;
-        return;
-    }
-
-    // Deep link + web fallback
-    var isMobile=/android|iphone|ipad|ipod|mobile/i.test(navigator.userAgent);
-    if(isMobile && pl.mobile){
-        var timer=setTimeout(function(){
-            window.open(pl.web,'_blank');
-        }, 1500);
-        window.addEventListener('blur',function(){clearTimeout(timer);},{once:true});
-        window.location.href=pl.mobile;
-    } else {
-        window.open(pl.web,'_blank');
-    }
+    const pl=_sharePlatforms[idx];if(!pl)return;
+    if(pl.copyOpen){fallbackCopy(_shareText,pl.copyMsg);setTimeout(()=>tryOpenApp(pl.appScheme),600);return;}
+    if(pl.onlyCopy){fallbackCopy(_shareText,pl.copyMsg);return;}
+    if(pl.isEmail){window.location.href='mailto:?subject='+pl.subj+'&body='+pl.body;return;}
+    if(pl.isSms){window.location.href=(/iphone|ipad|ipod/i.test(navigator.userAgent)?'sms:&body=':'sms:?body=')+pl.body;return;}
+    const isMobile=/android|iphone|ipad|ipod|mobile/i.test(navigator.userAgent);
+    if(isMobile&&pl.mobile){const t=setTimeout(()=>window.open(pl.web,'_blank'),1500);window.addEventListener('blur',()=>clearTimeout(t),{once:true});window.location.href=pl.mobile;}
+    else window.open(pl.web,'_blank');
 }
-
-function tryOpenApp(scheme){
-    var iframe=document.createElement('iframe');
-    iframe.style.cssText='display:none;width:0;height:0;border:0';
-    iframe.src=scheme;
-    document.body.appendChild(iframe);
-    setTimeout(function(){
-        if(document.body.contains(iframe)) document.body.removeChild(iframe);
-    }, 2000);
+function tryOpenApp(scheme){const i=document.createElement('iframe');i.style.cssText='display:none;width:0;height:0;border:0';i.src=scheme;document.body.appendChild(i);setTimeout(()=>{if(document.body.contains(i))document.body.removeChild(i);},2000);}
+function fallbackCopy(text,msg){
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(()=>showToast(msg||'Copy ho gayi!')).catch(()=>legacyCopy(text,msg));}
+    else legacyCopy(text,msg);
 }
-
-function fallbackCopy(text, msg){
-    // Try clipboard API first
-    if(navigator.clipboard && navigator.clipboard.writeText){
-        navigator.clipboard.writeText(text).then(function(){
-            showToast(msg||'Copy ho gayi!');
-        }).catch(function(){
-            legacyCopy(text, msg);
-        });
-    } else {
-        legacyCopy(text, msg);
-    }
-}
-
-function legacyCopy(text, msg){
-    var ta=document.createElement('textarea');
-    ta.value=text;
-    ta.style.cssText='position:fixed;left:-9999px;top:-9999px;opacity:0';
-    document.body.appendChild(ta);
-    ta.focus();
-    ta.select();
-    try{
-        document.execCommand('copy');
-        showToast(msg||'Copy ho gayi!');
-    } catch(e){
-        showToast('Copy nahi ho saka - manually select karein.');
-    }
-    document.body.removeChild(ta);
-}
-
-function copyShareText(){
-    fallbackCopy(_shareText,'Details copy ho gayi! Kisi bhi app mein paste karo.');
-}
-
+function legacyCopy(text,msg){const ta=document.createElement('textarea');ta.value=text;ta.style.cssText='position:fixed;left:-9999px;top:-9999px;opacity:0';document.body.appendChild(ta);ta.focus();ta.select();try{document.execCommand('copy');showToast(msg||'Copy ho gayi!');}catch(e){showToast('Copy nahi ho saka');}document.body.removeChild(ta);}
 function shareDownloadPDF(){
-    var p=properties.find(function(pr){return pr.id===_sharePropertyId;});
-    var fname=((p&&p.title||'Property').replace(/[^a-z0-9]/gi,'_'))+'_photos.pdf';
-    if(!_sharePdfBlob){
-        if(_sharePropertyId) downloadPropertyPDF(_sharePropertyId);
-        return;
-    }
-    // Try native file share (mobile)
-    try{
-        if(navigator.canShare){
-            var testFile=new File([_sharePdfBlob],fname,{type:'application/pdf'});
-            if(navigator.canShare({files:[testFile]})){
-                navigator.share({title:'Property Photos - '+(p&&p.title||''),files:[testFile]})
-                .then(function(){showToast('PDF share ho gayi!');})
-                .catch(function(){triggerPdfDownload(fname);});
-                return;
-            }
-        }
-    } catch(e){}
+    const p=properties.find(pr=>pr.id===_sharePropertyId);
+    const fname=((p&&p.title||'Property').replace(/[^a-z0-9]/gi,'_'))+'_photos.pdf';
+    if(!_sharePdfBlob){if(_sharePropertyId)downloadPropertyPDF(_sharePropertyId);return;}
+    try{if(navigator.canShare){const f=new File([_sharePdfBlob],fname,{type:'application/pdf'});if(navigator.canShare({files:[f]})){navigator.share({title:'Property Photos',files:[f]}).then(()=>showToast('PDF share ho gayi!')).catch(()=>triggerPdfDownload(fname));return;}}}catch(e){}
     triggerPdfDownload(fname);
 }
-
-function triggerPdfDownload(fname){
-    var url=URL.createObjectURL(_sharePdfBlob);
-    var a=document.createElement('a');
-    a.href=url; a.download=fname||'property_photos.pdf';
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-    setTimeout(function(){URL.revokeObjectURL(url);},1000);
-    showToast('PDF download ho gayi!');
-}
-
-function closeShareModal(){
-    document.getElementById('shareModal').classList.remove('active');
-}
-
+function triggerPdfDownload(fname){const url=URL.createObjectURL(_sharePdfBlob);const a=document.createElement('a');a.href=url;a.download=fname||'property_photos.pdf';document.body.appendChild(a);a.click();document.body.removeChild(a);setTimeout(()=>URL.revokeObjectURL(url),1000);showToast('PDF download ho gayi!');}
+function closeShareModal(){document.getElementById('shareModal').classList.remove('active')}
 async function buildSharePdf(p){
-    if(!window.jspdf) return null;
+    if(!window.jspdf)return null;
     try{
-        const {jsPDF}=window.jspdf;
-        const doc=new jsPDF('p','mm','a4');
-        const pageW=210,pageH=297,margin=10,contentW=190;
-        const allImages=[];
-        const labels=p.imageLabels||{};
-        const labelKeys=['main','second','third','fourth','fifth','sixth'];
-        const labelNames=['Balcony','Master Bedroom','Kitchen','Living Room','Bathroom','View'];
-        for(let i=0;i<6;i++){
-            if(p.images[i]&&p.images[i].trim())
-                allImages.push({url:p.images[i],label:labels[labelKeys[i]]||labelNames[i]||('Image '+(i+1)),num:i+1});
-        }
-        if(allImages.length===0) return null;
-        async function loadImg(url){
-            return new Promise(resolve=>{
-                const img=new Image(); img.crossOrigin='anonymous';
-                img.onload=()=>{
-                    const c=document.createElement('canvas');
-                    c.width=img.naturalWidth||800; c.height=img.naturalHeight||600;
-                    c.getContext('2d').drawImage(img,0,0);
-                    resolve(c.toDataURL('image/jpeg',0.88));
-                };
-                img.onerror=()=>resolve(null);
-                img.src=url; setTimeout(()=>resolve(null),8000);
-            });
-        }
-        const imgH=(pageH-margin*3)/2;
+        const{jsPDF}=window.jspdf;const doc=new jsPDF('p','mm','a4');
+        const margin=10,contentW=190,imgH=(297-margin*3)/2;
+        const allImages=[];const labels=p.imageLabels||{};const labelKeys=['main','second','third','fourth','fifth','sixth'];const labelNames=['Balcony','Master Bedroom','Kitchen','Living Room','Bathroom','View'];
+        for(let i=0;i<6;i++){if(p.images[i]&&p.images[i].trim())allImages.push({url:p.images[i],label:labels[labelKeys[i]]||labelNames[i],num:i+1});}
+        if(allImages.length===0)return null;
+        async function loadImg(url){return new Promise(resolve=>{const img=new Image();img.crossOrigin='anonymous';img.onload=()=>{const c=document.createElement('canvas');c.width=img.naturalWidth||800;c.height=img.naturalHeight||600;c.getContext('2d').drawImage(img,0,0);resolve(c.toDataURL('image/jpeg',0.88));};img.onerror=()=>resolve(null);img.src=url;setTimeout(()=>resolve(null),8000);});}
         let imgIndex=0,pageNum=0;
         while(imgIndex<allImages.length){
-            if(pageNum>0) doc.addPage();
-            pageNum++;
+            if(pageNum>0)doc.addPage();pageNum++;
             for(let slot=0;slot<2;slot++){
-                if(imgIndex>=allImages.length) break;
-                const item=allImages[imgIndex];
-                const x=margin, y=margin+slot*(imgH+margin);
-                doc.setFillColor(230,230,230); doc.roundedRect(x,y,contentW,imgH,2,2,'F');
+                if(imgIndex>=allImages.length)break;
+                const item=allImages[imgIndex];const x=margin,y=margin+slot*(imgH+margin);
+                doc.setFillColor(230,230,230);doc.roundedRect(x,y,contentW,imgH,2,2,'F');
                 const dataUrl=await loadImg(item.url);
-                if(dataUrl) doc.addImage(dataUrl,'JPEG',x,y,contentW,imgH,undefined,'FAST');
-                if(item.label){
-                    const fs=9; doc.setFontSize(fs);
-                    const tw=doc.getStringUnitWidth(item.label)*fs*0.352+8;
-                    doc.setFillColor(255,255,255); doc.roundedRect(x+4,y+imgH-8,tw,6.5,2,2,'F');
-                    doc.setTextColor(20,20,20); doc.setFont('helvetica','bold');
-                    doc.text(item.label,x+8,y+imgH-3.2);
-                }
-                doc.setFillColor(26,42,69); doc.roundedRect(x+contentW-18,y+3,15,6.5,2,2,'F');
-                doc.setFontSize(6.5); doc.setTextColor(255,255,255); doc.setFont('helvetica','normal');
-                doc.text(item.num+'/'+allImages.length,x+contentW-10.5,y+7.5,{align:'center'});
+                if(dataUrl)doc.addImage(dataUrl,'JPEG',x,y,contentW,imgH,undefined,'FAST');
+                if(item.label){const fs=9;doc.setFontSize(fs);const tw=doc.getStringUnitWidth(item.label)*fs*0.352+8;doc.setFillColor(255,255,255);doc.roundedRect(x+4,y+imgH-8,tw,6.5,2,2,'F');doc.setTextColor(20,20,20);doc.setFont('helvetica','bold');doc.text(item.label,x+8,y+imgH-3.2);}
+                doc.setFillColor(26,42,69);doc.roundedRect(x+contentW-18,y+3,15,6.5,2,2,'F');doc.setFontSize(6.5);doc.setTextColor(255,255,255);doc.setFont('helvetica','normal');doc.text(item.num+'/'+allImages.length,x+contentW-10.5,y+7.5,{align:'center'});
                 imgIndex++;
             }
         }
         return doc.output('blob');
-    }catch(e){ return null; }
+    }catch(e){return null;}
 }
 
-// ===== PDF DOWNLOAD - HAR IMAGE ALAG ALAG (EK PAGE PAR 2 IMAGES) =====
+// ===== PDF DOWNLOAD =====
 async function downloadPropertyPDF(id){
-    const p=properties.find(pr=>pr.id===id);
-    if(!p)return;
+    const p=properties.find(pr=>pr.id===id);if(!p)return;
     showToast('PDF ban raha hai...');
-
-    if(!window.jspdf){
-        showToast('PDF library load ho rahi hai, dobara try karen...');
-        return;
-    }
-
-    const {jsPDF}=window.jspdf;
-    const doc=new jsPDF('p','mm','a4');
-    const pageW=210, pageH=297;
-    const margin=10;
-    const contentW=pageW-margin*2;
-
-    // Sari images collect karo
-    const allImages=[];
-    const labels=p.imageLabels||{};
-    const labelKeys=['main','second','third','fourth','fifth','sixth'];
-    const labelNames=['Balcony','Master Bedroom','Kitchen','Living Room','Bathroom','View'];
-    for(let i=0;i<6;i++){
-        if(p.images[i]&&p.images[i].trim()){
-            allImages.push({
-                url:p.images[i],
-                label:labels[labelKeys[i]]||labelNames[i]||('Image '+(i+1)),
-                num:i+1
-            });
-        }
-    }
-
-    if(allImages.length===0){
-        showToast('Koi image nahi mili!');
-        return;
-    }
-
-    // Image load karne ka function
-    async function loadImageToCanvas(url){
-        return new Promise((resolve)=>{
-            const img=new Image();
-            img.crossOrigin='anonymous';
-            img.onload=()=>{
-                const canvas=document.createElement('canvas');
-                canvas.width=img.naturalWidth||800;
-                canvas.height=img.naturalHeight||600;
-                canvas.getContext('2d').drawImage(img,0,0);
-                resolve(canvas.toDataURL('image/jpeg',0.92));
-            };
-            img.onerror=()=>resolve(null);
-            img.src=url;
-            setTimeout(()=>resolve(null),8000);
-        });
-    }
-
-    // Har page par 2 images (ek page par 2 rows)
-    // Har image ka size: full width, half page height
-    const imgW=contentW;
-    const imgH=(pageH-margin*3)/2; // 2 images per page with gap
-    const gap=margin;
-
-    let pageNum=0;
-    let imgIndex=0;
-
+    if(!window.jspdf){showToast('PDF library load ho rahi hai...');return;}
+    const{jsPDF}=window.jspdf;const doc=new jsPDF('p','mm','a4');
+    const margin=10,contentW=190,imgH=(297-margin*3)/2;
+    const allImages=[];const labels=p.imageLabels||{};const labelKeys=['main','second','third','fourth','fifth','sixth'];const labelNames=['Balcony','Master Bedroom','Kitchen','Living Room','Bathroom','View'];
+    for(let i=0;i<6;i++){if(p.images[i]&&p.images[i].trim())allImages.push({url:p.images[i],label:labels[labelKeys[i]]||labelNames[i],num:i+1});}
+    if(allImages.length===0){showToast('Koi image nahi mili!');return;}
+    async function loadImageToCanvas(url){return new Promise(resolve=>{const img=new Image();img.crossOrigin='anonymous';img.onload=()=>{const c=document.createElement('canvas');c.width=img.naturalWidth||800;c.height=img.naturalHeight||600;c.getContext('2d').drawImage(img,0,0);resolve(c.toDataURL('image/jpeg',0.92));};img.onerror=()=>resolve(null);img.src=url;setTimeout(()=>resolve(null),8000);});}
+    let pageNum=0,imgIndex=0;
     while(imgIndex<allImages.length){
-        if(pageNum>0) doc.addPage();
-        pageNum++;
-
-        // Page par 2 images render karo
+        if(pageNum>0)doc.addPage();pageNum++;
         for(let slot=0;slot<2;slot++){
-            if(imgIndex>=allImages.length) break;
-            const item=allImages[imgIndex];
-            const x=margin;
-            const y=margin + slot*(imgH+gap);
-
-            // Image background
-            doc.setFillColor(230,230,230);
-            doc.roundedRect(x,y,imgW,imgH,2,2,'F');
-
-            // Image load & draw
+            if(imgIndex>=allImages.length)break;
+            const item=allImages[imgIndex];const x=margin,y=margin+slot*(imgH+margin);
+            doc.setFillColor(230,230,230);doc.roundedRect(x,y,contentW,imgH,2,2,'F');
             const dataUrl=await loadImageToCanvas(item.url);
-            if(dataUrl){
-                doc.addImage(dataUrl,'JPEG',x,y,imgW,imgH,undefined,'FAST');
-            } else {
-                doc.setFontSize(10);doc.setTextColor(150,150,150);
-                doc.text('Image Load Nahi Hui',x+imgW/2,y+imgH/2,{align:'center',baseline:'middle'});
-            }
-
-            // Label badge - bottom left corner of image
-            const labelText=item.label||'';
-            if(labelText.trim()){
-                const badgePad=4;
-                const fontSize=9;
-                doc.setFontSize(fontSize);
-                const textW=doc.getStringUnitWidth(labelText)*fontSize*0.352;
-                const badgeW=textW+badgePad*2;
-                const badgeH=7;
-                const bx=x+4;
-                const by=y+imgH-badgeH-4;
-                doc.setFillColor(255,255,255);
-                doc.roundedRect(bx,by,badgeW,badgeH,2,2,'F');
-                doc.setTextColor(20,20,20);
-                doc.setFont('helvetica','bold');
-                doc.text(labelText,bx+badgePad,by+badgeH-2);
-            }
-
-            // Image number badge - top right
-            const numText=''+item.num+' / '+allImages.length;
-            doc.setFillColor(26,42,69);
-            doc.roundedRect(x+imgW-18,y+3,15,6.5,2,2,'F');
-            doc.setFontSize(6.5);doc.setTextColor(255,255,255);doc.setFont('helvetica','normal');
-            doc.text(numText,x+imgW-10.5,y+7.5,{align:'center'});
-
+            if(dataUrl){doc.addImage(dataUrl,'JPEG',x,y,contentW,imgH,undefined,'FAST');}
+            else{doc.setFontSize(10);doc.setTextColor(150,150,150);doc.text('Image Load Nahi Hui',x+contentW/2,y+imgH/2,{align:'center',baseline:'middle'});}
+            if(item.label&&item.label.trim()){const fontSize=9;doc.setFontSize(fontSize);const textW=doc.getStringUnitWidth(item.label)*fontSize*0.352;const badgeW=textW+8;doc.setFillColor(255,255,255);doc.roundedRect(x+4,y+imgH-11,badgeW,7,2,2,'F');doc.setTextColor(20,20,20);doc.setFont('helvetica','bold');doc.text(item.label,x+8,y+imgH-5.2);}
+            doc.setFillColor(26,42,69);doc.roundedRect(x+contentW-18,y+3,15,6.5,2,2,'F');doc.setFontSize(6.5);doc.setTextColor(255,255,255);doc.setFont('helvetica','normal');doc.text(item.num+'/'+allImages.length,x+contentW-10.5,y+7.5,{align:'center'});
             imgIndex++;
         }
     }
-
-    const fileName=((p.title||'Property').replace(/[^a-zA-Z0-9 ]/g,'_'))+'_photos.pdf';
-    doc.save(fileName);
-    showToast('PDF ready! Sari '+allImages.length+' images download ho gayi!');
+    doc.save(((p.title||'Property').replace(/[^a-zA-Z0-9 ]/g,'_'))+'_photos.pdf');
+    showToast('PDF ready! '+allImages.length+' images download ho gayi!');
 }
-// ===== PERFORMANCE: Debounced search =====
+
+// ===== SEARCH DEBOUNCE =====
 let _searchDebounce=null;
-document.getElementById('searchInput').addEventListener('input',function(){
-    clearTimeout(_searchDebounce);
-    _searchDebounce=setTimeout(applyFilters,350);
-});
-document.getElementById('searchInput').addEventListener('keyup',function(e){
-    if(e.key==='Enter'){clearTimeout(_searchDebounce);applyFilters();}
-});
+document.getElementById('searchInput').addEventListener('input',function(){clearTimeout(_searchDebounce);_searchDebounce=setTimeout(applyFilters,350);});
+document.getElementById('searchInput').addEventListener('keyup',function(e){if(e.key==='Enter'){clearTimeout(_searchDebounce);applyFilters();}});
 
-// ===== PERFORMANCE: Save properties efficiently =====
-const _origSave=function(data){
-    try{localStorage.setItem('properties',JSON.stringify(data));}
-    catch(e){
-        // Storage full - remove oldest 10%
-        const sorted=[...data].sort((a,b)=>new Date(a.createdAt)-new Date(b.createdAt));
-        const trimmed=sorted.slice(Math.floor(sorted.length*0.1));
-        try{localStorage.setItem('properties',JSON.stringify(trimmed));}
-        catch(e2){console.warn('Storage full, cannot save');}
-    }
-};
-
-// Patch all localStorage.setItem('properties') calls to use safe save
+// ===== SAFE STORAGE =====
 const _origSetItem=localStorage.setItem.bind(localStorage);
 localStorage.setItem=function(key,val){
-    if(key==='properties'){_origSave(JSON.parse(val));return;}
-    try{_origSetItem(key,val);}catch(e){}
-};
-
-// ===== SEO: Update page title dynamically =====
-function updatePageTitle(section){
-    if(section==='properties'){
-        document.title='UAE Properties - Buy, Rent & Sell Real Estate Dubai Abu Dhabi';
-    } else {
-        document.title='Upload Property - UAE Properties Portal';
+    if(key==='properties'){
+        try{_origSetItem(key,val);}catch(e){
+            const data=JSON.parse(val);const sorted=[...data].sort((a,b)=>new Date(a.createdAt)-new Date(b.createdAt));const trimmed=sorted.slice(Math.floor(sorted.length*0.1));
+            try{_origSetItem(key,JSON.stringify(trimmed));}catch(e2){console.warn('Storage full');}
+        }
+        return;
     }
-}
-
-// Patch showSection to also update title
-const _origShowSection=showSection;
-window.showSection=function(section,el){
-    _origShowSection(section,el);
-    updatePageTitle(section);
+    try{_origSetItem(key,val);}catch(e){}
 };
 
 // Init
