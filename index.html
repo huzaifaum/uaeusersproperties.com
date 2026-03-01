@@ -50,17 +50,17 @@
         body{background-color:var(--bg-primary);color:var(--text-primary);overflow-x:hidden}
 
         /* ===== LOGIN ===== */
-        .login-page{min-height:100vh;display:flex;justify-content:center;align-items:center;padding:20px;background:linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.75)),url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi--ILPQ3v9d-cjGr8sLF-OURqyYeGF7HXMw&s') center/cover no-repeat}
+        .login-page{min-height:100vh;display:flex;justify-content:center;align-items:center;padding:20px;background:linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.75)),url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800') center/cover no-repeat}
         .login-container{background:rgba(255,255,255,0.98);padding:30px;border-radius:20px;width:100%;max-width:420px;box-shadow:0 20px 50px rgba(0,0,0,0.3);border:1px solid rgba(201,162,39,0.3)}
         .header-brand{text-align:center;margin-bottom:25px}
         .header-logo{width:100px;height:100px;object-fit:contain;margin-bottom:15px;filter:drop-shadow(0 4px 8px rgba(201,162,39,0.3))}
         .header-brand h1{color:#1f3f5b;font-size:22px;font-weight:700;margin-bottom:5px}
-        .subtitle{color:#666;font-size:15px}
+        .subtitle{color:#333;font-size:15px;font-weight:500}
         .login-tabs{display:flex;gap:1rem;margin-bottom:2rem}
         .login-tab{flex:1;padding:1rem;background:#f5f5f5;border:2px solid #ddd;border-radius:10px;color:#333;cursor:pointer;text-align:center;font-weight:500;transition:all 0.3s}
         .login-tab.active{border-color:var(--primary);color:var(--primary);background:rgba(201,162,39,0.1)}
         .login-form .form-group{margin-bottom:1.5rem}
-        .login-form label{display:block;margin-bottom:0.5rem;color:#555;font-size:0.9rem;font-weight:500}
+        .login-form label{display:block;margin-bottom:0.5rem;color:#333;font-size:0.9rem;font-weight:500}
         .login-form input{width:100%;padding:1rem;background:#fff;border:2px solid #ddd;border-radius:10px;color:#333;font-size:1rem;transition:all 0.3s}
         .login-form input:focus{outline:none;border-color:var(--primary)}
         .login-btn{width:100%;padding:1rem;background:var(--primary);color:#000;border:none;border-radius:10px;font-size:1rem;font-weight:600;cursor:pointer;transition:all 0.3s;margin-top:1rem}
@@ -247,15 +247,26 @@
         .feature{background:#f3f4f6;padding:8px 12px;border-radius:30px;font-size:11px;display:flex;align-items:center;gap:6px;color:#333;font-weight:500;box-shadow:0 2px 5px rgba(0,0,0,0.05)}
         .feature i{color:var(--primary);font-size:14px}
 
-        /* Contact */
+        /* Contact - Updated: Only numbers without buttons */
         .contact{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-top:14px;padding-top:14px;border-top:2px solid #eee}
-        .numbers{font-size:12px;color:#333}
-        .numbers div{margin:4px 0;display:flex;align-items:center;gap:8px}
-        .numbers i{color:var(--primary);width:18px;font-size:12px}
+        .numbers{font-size:13px;color:#333;display:flex;flex-direction:column;gap:5px}
+        .numbers div{margin:4px 0;display:flex;align-items:center;gap:8px;cursor:pointer;transition:color 0.3s;padding:5px 8px;border-radius:8px}
+        .numbers div:hover{background:#f0f0f0}
+        .numbers i{color:var(--primary);width:18px;font-size:14px}
+        .numbers a{color:#333;text-decoration:none}
         .btns{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
         .btn{padding:9px 18px;border:none;border-radius:40px;color:#fff;font-size:12px;font-weight:600;cursor:pointer;transition:all 0.3s;display:inline-flex;align-items:center;gap:5px;height:36px;white-space:nowrap}
         .btn:hover{transform:translateY(-2px);box-shadow:0 5px 15px rgba(0,0,0,0.2)}
-        .contact-btn{background:linear-gradient(135deg,#c9a227,#b88945)}
+        
+        /* NEW: Video Button */
+        .video-btn{background:linear-gradient(135deg,#e1306c,#c13584);color:white}
+        .video-btn:hover{transform:translateY(-2px);box-shadow:0 5px 15px rgba(225,48,108,0.4)}
+        
+        /* NEW: Screenshot Button */
+        .screenshot-btn{background:linear-gradient(135deg,#3b82f6,#2563eb);color:white}
+        .screenshot-btn:hover{transform:translateY(-2px);box-shadow:0 5px 15px rgba(59,130,246,0.4)}
+        
+        .contact-btn{background:linear-gradient(135deg,#c9a227,#b88945);display:none} /* Hidden */
         .download-btn{background:#0c3554}
         .edit-btn{background:linear-gradient(135deg,#3b82f6,#2563eb);color:white;padding:9px 18px;border:none;border-radius:40px;cursor:pointer;font-size:12px;font-weight:600;transition:all 0.3s;display:inline-flex;align-items:center;gap:5px;height:36px;white-space:nowrap}
         .edit-btn:hover{transform:translateY(-2px);box-shadow:0 5px 15px rgba(59,130,246,0.4)}
@@ -279,6 +290,22 @@
         .edit-form-group label{display:block;margin-bottom:5px;color:#333;font-weight:500}
         .edit-form-group input,.edit-form-group select,.edit-form-group textarea{width:100%;padding:10px;border:2px solid #ddd;border-radius:10px;font-family:'Poppins',sans-serif}
         .save-edit-btn{width:100%;padding:12px;background:var(--primary);color:#000;border:none;border-radius:10px;font-weight:600;cursor:pointer;margin-top:20px}
+
+        /* Video Modal */
+        .video-modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.95);z-index:3000;justify-content:center;align-items:center;padding:20px}
+        .video-modal.active{display:flex}
+        .video-content{background:#fff;border-radius:20px;max-width:800px;width:100%;padding:20px;position:relative}
+        .video-close{position:absolute;top:-15px;right:-15px;width:40px;height:40px;background:var(--danger);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;color:white;font-size:20px;z-index:1}
+        .video-wrapper{width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+        .video-wrapper iframe{width:100%;height:100%;border:none}
+        .video-input-group{display:flex;gap:10px;margin-top:15px}
+        .video-input-group input{flex:1;padding:12px;border:2px solid #ddd;border-radius:10px;font-size:14px}
+        .video-input-group button{padding:12px 20px;background:var(--primary);border:none;border-radius:10px;font-weight:600;cursor:pointer}
+
+        /* Screenshot Preview */
+        .screenshot-preview{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.9);z-index:4000;display:none;justify-content:center;align-items:center;padding:20px}
+        .screenshot-preview.active{display:flex}
+        .screenshot-image{max-width:90%;max-height:90%;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,0.5)}
 
         /* Toast */
         .notification-toast{position:fixed;top:100px;right:20px;z-index:9999;background:white;color:#333;padding:12px 20px;border-radius:50px;box-shadow:0 5px 20px rgba(0,0,0,0.2);display:flex;align-items:center;gap:10px;transform:translateX(400px);transition:transform 0.3s;border-left:4px solid var(--primary)}
@@ -359,7 +386,7 @@
         .share-pdf-btn{padding:9px 18px;background:linear-gradient(135deg,#c9a227,#b48a1a);border:none;border-radius:30px;color:#000;font-weight:700;font-size:12px;cursor:pointer;white-space:nowrap;flex-shrink:0}
         .share-close-btn{width:100%;padding:13px;background:#f0f0f0;border:none;border-radius:14px;font-size:14px;font-weight:600;color:#555;cursor:pointer;margin-top:4px}
         .share-close-btn:hover{background:#e0e0e0}
-        /* NEW: Timer Edit Modal */
+        /* Timer Edit Modal */
         .timer-edit-modal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.8);z-index:3000;justify-content:center;align-items:center;padding:20px}
         .timer-edit-modal.active{display:flex}
         .timer-edit-content{background:#1a2a45;border-radius:20px;max-width:500px;width:100%;padding:30px;border:2px solid var(--primary);position:relative}
@@ -417,11 +444,28 @@
     </div>
 </div>
 
+<!-- Video Modal -->
+<div id="videoModal" class="video-modal">
+    <div class="video-content">
+        <div class="video-close" onclick="closeVideoModal()"><i class="fas fa-times"></i></div>
+        <div class="video-wrapper" id="videoWrapper"></div>
+        <div class="video-input-group">
+            <input type="text" id="videoUrlInput" placeholder="Enter YouTube/Video URL...">
+            <button onclick="updateVideo()">Load Video</button>
+        </div>
+    </div>
+</div>
+
+<!-- Screenshot Preview -->
+<div id="screenshotPreview" class="screenshot-preview" onclick="this.classList.remove('active')">
+    <img src="" alt="Screenshot" class="screenshot-image" id="screenshotImage">
+</div>
+
 <!-- Login Page -->
 <div class="login-page" id="loginPage">
     <div class="login-container">
         <div class="header-brand">
-            <img src="https://cdn-icons-png.flaticon.com/512/3176/3176366.png" alt="UAE Properties Logo" class="header-logo">
+            <img src="image-removebg-preview.png" alt="UAE Properties Logo" class="header-logo">
             <h1>UAE Properties</h1>
             <p class="subtitle">Premium Property Portal</p>
         </div>
@@ -431,11 +475,11 @@
         </div>
         <div class="login-form">
             <div class="form-group">
-                <label>Username</label>
+                <label style="color: #000;">Username</label>
                 <input type="text" id="username" placeholder="Enter username" value="user">
             </div>
             <div class="form-group">
-                <label>Password</label>
+                <label style="color: #000;">Password</label>
                 <input type="password" id="password" placeholder="Enter password" value="password123">
             </div>
             <button class="login-btn" onclick="handleLogin()">Login to Dashboard</button>
@@ -447,7 +491,7 @@
 <div class="dashboard" id="dashboard">
     <nav class="navbar">
         <div class="logo-box">
-            <img src="https://cdn-icons-png.flaticon.com/512/3176/3176366.png" alt="UAE Properties Logo" class="logo-img">
+            <img src="image-removebg-preview.png" alt="UAE Properties Logo" class="logo-img">
             <div class="logo-text">UAE Properties<span>Premium Real Estate</span></div>
         </div>
         <div class="nav-links" id="navLinks">
@@ -553,7 +597,7 @@
                     <h2><i class="fas fa-building"></i> Available Properties</h2>
                     <div class="search-box">
                         <i class="fas fa-search"></i>
-                        <input type="text" id="searchInput" placeholder="Search properties...">
+                        <input type="text" id="searchInput" placeholder="Search by title, code, location...">
                     </div>
                 </div>
                 <div class="properties-grid" id="propertiesGrid"></div>
@@ -688,6 +732,10 @@
                             <input type="number" id="propertyBathrooms" placeholder="Number of bathrooms" value="1">
                         </div>
                         <div class="form-group">
+                            <label>Video URL (YouTube/MP4)</label>
+                            <input type="url" id="propertyVideoUrl" placeholder="https://youtube.com/watch?v=...">
+                        </div>
+                        <div class="form-group">
                             <label>Available In (text)</label>
                             <input type="text" id="availableIn" placeholder="e.g., 1 day, 7 days, 2 weeks">
                         </div>
@@ -794,7 +842,6 @@
     </div>
 </div>
 
-
 <!-- Share Modal -->
 <div class="share-modal" id="shareModal" onclick="if(event.target===this)closeShareModal()">
     <div class="share-sheet">
@@ -842,7 +889,7 @@ const validUser = {username:'user',password:'password123'};
 const validAdmin = {username:'admin',password:'admin123'};
 let currentUser = null;
 // Version check - agar purana data hai to clear karo
-const DATA_VERSION = 'v3';
+const DATA_VERSION = 'v4';
 if(localStorage.getItem('dataVersion') !== DATA_VERSION){
     localStorage.removeItem('properties');
     localStorage.setItem('dataVersion', DATA_VERSION);
@@ -850,7 +897,7 @@ if(localStorage.getItem('dataVersion') !== DATA_VERSION){
 let properties = JSON.parse(localStorage.getItem('properties')) || [];
 let activeTimerType = 'user'; // track login tab
 
-// Sample data
+// Sample data with video URLs
 if(properties.length===0){
     const today=new Date();
     const in1day=new Date(today); in1day.setDate(in1day.getDate()+1);
@@ -872,6 +919,7 @@ if(properties.length===0){
             images:['https://images.unsplash.com/photo-1501183638710-841dd1904471?w=800','https://images.unsplash.com/photo-1554995207-c18c203602cb?w=800','https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800','https://images.unsplash.com/photo-1560448075-bb4caa6c0c39?w=800','https://images.unsplash.com/photo-1560184897-ae75f418493e?w=800','https://images.unsplash.com/photo-1560185009-5bf9f2849488?w=800'],
             contact:{whatsapp:'+971 50 123 4567',phone:'+971 4 987 6543'},
             locationLink:'https://maps.google.com',
+            videoUrl:'https://youtu.be/WFXV9kNllRw?si=0_SV01MrgH71uBwN',
             userId:'user', status:'approved',
             createdAt:day2.toISOString(),
             availableFrom:in1day.toISOString(),
@@ -889,6 +937,7 @@ if(properties.length===0){
             images:['https://images.unsplash.com/photo-1613977257363-707ba9348227?w=800','https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800','https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800','https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800','https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800','https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=800'],
             contact:{whatsapp:'+971 50 987 6543',phone:'+971 4 123 4567'},
             locationLink:'https://maps.google.com',
+            videoUrl:'https://youtu.be/WFXV9kNllRw?si=0_SV01MrgH71uBwN',
             userId:'user', status:'approved',
             createdAt:day1.toISOString(),
             availableFrom:in7days.toISOString(),
@@ -906,6 +955,7 @@ if(properties.length===0){
             images:['https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800','https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800','https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800','https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800','https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800','https://images.unsplash.com/photo-1560185007-c5ca9d2c014d?w=800'],
             contact:{whatsapp:'+971 55 456 7890',phone:'+971 2 345 6789'},
             locationLink:'https://maps.google.com',
+            videoUrl:'https://youtu.be/WFXV9kNllRw?si=0_SV01MrgH71uBwN',
             userId:'user', status:'approved',
             createdAt:day0.toISOString(),
             availableFrom:in3days.toISOString(),
@@ -1161,6 +1211,7 @@ function uploadProperty(){
         images:imageUrls,
         contact:{whatsapp:document.getElementById('whatsappNumber').value||'+971 50 123 4567',phone:document.getElementById('phoneNumber').value||'+971 4 987 6543'},
         locationLink:document.getElementById('locationLink')?.value||'https://maps.google.com',
+        videoUrl:document.getElementById('propertyVideoUrl')?.value||'',
         availableIn:document.getElementById('availableIn')?.value||'',
         availableFrom:availDate?new Date(availDate).toISOString():'',
         status:'pending',
@@ -1174,6 +1225,113 @@ function uploadProperty(){
     showToast('Property uploaded! Waiting for admin approval.');
     showSection('properties');
 }
+
+// ===== VIDEO MODAL =====
+let currentVideoPropertyId = null;
+
+function openVideoModal(id, e){
+    if(e) e.stopPropagation();
+    const p = properties.find(p => p.id === id);
+    if(!p) return;
+    currentVideoPropertyId = id;
+    const wrapper = document.getElementById('videoWrapper');
+    const url = p.videoUrl || '';
+    
+    if(url.includes('youtube.com') || url.includes('youtu.be')){
+        let embedUrl = url;
+        if(url.includes('watch?v=')){
+            embedUrl = url.replace('watch?v=', 'embed/');
+        } else if(url.includes('youtu.be/')){
+            embedUrl = url.replace('youtu.be/', 'youtube.com/embed/');
+        }
+        wrapper.innerHTML = `<iframe src="${embedUrl}" allowfullscreen></iframe>`;
+    } else if(url){
+        wrapper.innerHTML = `<video src="${url}" controls style="width:100%;height:100%;"></video>`;
+    } else {
+        wrapper.innerHTML = '<p style="color:#333;text-align:center;padding:40px;">No video available for this property</p>';
+    }
+    
+    document.getElementById('videoUrlInput').value = p.videoUrl || '';
+    document.getElementById('videoModal').classList.add('active');
+}
+
+function closeVideoModal(){
+    document.getElementById('videoModal').classList.remove('active');
+    document.getElementById('videoWrapper').innerHTML = '';
+}
+
+function updateVideo(){
+    const newUrl = document.getElementById('videoUrlInput').value.trim();
+    if(!currentVideoPropertyId) return;
+    
+    properties = properties.map(p => {
+        if(p.id === currentVideoPropertyId){
+            p.videoUrl = newUrl;
+            p.timerUpdatedAt = new Date().toISOString(); // Move to top
+        }
+        return p;
+    });
+    localStorage.setItem('properties', JSON.stringify(properties));
+    
+    // Update video display
+    const wrapper = document.getElementById('videoWrapper');
+    if(newUrl.includes('youtube.com') || newUrl.includes('youtu.be')){
+        let embedUrl = newUrl;
+        if(newUrl.includes('watch?v=')){
+            embedUrl = newUrl.replace('watch?v=', 'embed/');
+        } else if(newUrl.includes('youtu.be/')){
+            embedUrl = newUrl.replace('youtu.be/', 'youtube.com/embed/');
+        }
+        wrapper.innerHTML = `<iframe src="${embedUrl}" allowfullscreen></iframe>`;
+    } else if(newUrl){
+        wrapper.innerHTML = `<video src="${newUrl}" controls style="width:100%;height:100%;"></video>`;
+    }
+    showToast('Video updated!');
+    applyFilters(); // Refresh to show updated position
+}
+
+// ===== SCREENSHOT FUNCTION =====
+function takeScreenshot(id, e){
+    if(e) e.stopPropagation();
+    const card = e ? e.closest('.property-card') : null;
+    if(!card) return;
+    
+    // Use html2canvas if available, otherwise fallback
+    if(typeof html2canvas !== 'undefined'){
+        html2canvas(card, {
+            scale: 1.5,
+            backgroundColor: '#ffffff',
+            logging: false,
+            allowTaint: false,
+            useCORS: true
+        }).then(canvas => {
+            const imgData = canvas.toDataURL('image/png');
+            const preview = document.getElementById('screenshotImage');
+            preview.src = imgData;
+            document.getElementById('screenshotPreview').classList.add('active');
+        }).catch(() => {
+            fallbackScreenshot(card);
+        });
+    } else {
+        fallbackScreenshot(card);
+    }
+}
+
+function fallbackScreenshot(card){
+    // Simple fallback - just show message
+    showToast('Screenshot feature requires html2canvas library');
+    // You could implement a simpler DOM-based screenshot here
+}
+
+// Load html2canvas dynamically
+function loadHtml2Canvas(){
+    if(typeof html2canvas !== 'undefined') return;
+    const script = document.createElement('script');
+    script.src = 'https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js';
+    script.onload = () => console.log('html2canvas loaded');
+    document.head.appendChild(script);
+}
+loadHtml2Canvas();
 
 // ===== COUNTDOWN TIMER =====
 let countdownInterval=null;
@@ -1302,6 +1460,7 @@ function openEditModal(id){
                     <option value="sold-out" ${p.propertyStatus==='sold-out'?'selected':''}>Sold Out</option>
                 </select>
             </div>
+            <div class="edit-form-group"><label>Video URL</label><input type="url" id="editVideoUrl" value="${p.videoUrl||''}" placeholder="https://youtube.com/..."></div>
             <div class="edit-form-group"><label>Description</label><textarea id="editDescription" rows="3">${p.description||''}</textarea></div>
             <div class="edit-form-group"><label>WhatsApp</label><input type="text" id="editWhatsapp" value="${p.contact?.whatsapp||''}"></div>
             <div class="edit-form-group"><label>Phone</label><input type="text" id="editPhone" value="${p.contact?.phone||''}"></div>
@@ -1321,6 +1480,7 @@ function savePropertyEdit(id){
     p.bedrooms=parseInt(document.getElementById('editBedrooms').value)||0;
     p.bathrooms=parseInt(document.getElementById('editBathrooms').value)||1;
     p.propertyStatus=document.getElementById('editStatus').value;
+    p.videoUrl=document.getElementById('editVideoUrl').value;
     p.description=document.getElementById('editDescription').value;
     p.contact={whatsapp:document.getElementById('editWhatsapp').value,phone:document.getElementById('editPhone').value};
     p.availableIn=document.getElementById('editAvailableIn').value;
@@ -1446,6 +1606,11 @@ function buildPropertyCardHTML(p){
     const timerEditBtn=currentUser?.type==='admin'
         ?`<button class="status-btn" onclick="openTimerModal(${p.id},event)" title="Edit Timer & Status"><i class="fas fa-clock"></i> Timer</button>`
         :'';
+    
+    // Format phone numbers for clickable links
+    const whatsappLink = p.contact?.whatsapp ? `https://wa.me/${p.contact.whatsapp.replace(/\D/g,'')}` : '#';
+    const phoneLink = p.contact?.phone ? `tel:${p.contact.phone.replace(/\D/g,'')}` : '#';
+    
     return`<div class="property-card" onclick="showPropertyDetails(${p.id})">
             <div class="card-header"><h1>Users Properties UAE</h1><p>Profile Code: ${p.profileCode||'—'}</p></div>
             <div class="card-badges">
@@ -1474,12 +1639,13 @@ function buildPropertyCardHTML(p){
             </div>
             <div class="contact">
                 <div class="numbers">
-                    <div><i class="fab fa-whatsapp"></i> ${p.contact?.whatsapp||'—'}</div>
-                    <div><i class="fas fa-phone"></i> ${p.contact?.phone||'—'}</div>
+                    <div onclick="event.stopPropagation(); window.open('${whatsappLink}', '_blank')"><i class="fab fa-whatsapp"></i> ${p.contact?.whatsapp||'—'}</div>
+                    <div onclick="event.stopPropagation(); window.location.href='${phoneLink}'"><i class="fas fa-phone"></i> ${p.contact?.phone||'—'}</div>
                 </div>
                 <div class="btns">
-                    <button class="btn contact-btn" onclick="event.stopPropagation();"><i class="fas fa-phone"></i> Contact</button>
+                    <button class="btn video-btn" onclick="event.stopPropagation(); openVideoModal(${p.id}, event)"><i class="fas fa-video"></i> Video</button>
                     <button class="btn download-btn" onclick="event.stopPropagation(); downloadPropertyPDF(${p.id})"><i class="fas fa-download"></i> PDF</button>
+                    <button class="btn screenshot-btn" onclick="event.stopPropagation(); takeScreenshot(${p.id}, event)"><i class="fas fa-camera"></i> Screenshot</button>
                     ${currentUser?.type==='admin'?`<button class="btn edit-btn" onclick="event.stopPropagation(); openEditModal(${p.id})"><i class="fas fa-edit"></i> Edit</button>`:''}
                 </div>
                 ${currentUser?.type==='admin'?`<div class="admin-actions">
@@ -1503,6 +1669,7 @@ function applyFilters(){
     const propertyStatus=document.querySelector('input[name="propertyStatus"]:checked')?.value;
     const rentalDuration=document.querySelector('input[name="rentalDuration"]:checked')?.value;
     const searchTerm=document.getElementById('searchInput').value.toLowerCase();
+    
     if(city) filtered=filtered.filter(p=>p.city===city);
     if(area) filtered=filtered.filter(p=>p.area===area);
     if(subArea) filtered=filtered.filter(p=>p.subArea===subArea);
@@ -1516,7 +1683,16 @@ function applyFilters(){
         const cb=document.querySelector(`.filter-options input[value="${a}"]`);
         if(cb?.checked) filtered=filtered.filter(p=>p.amenities?.[a]==='yes');
     });
-    if(searchTerm) filtered=filtered.filter(p=>(p.title||'').toLowerCase().includes(searchTerm)||(p.description||'').toLowerCase().includes(searchTerm)||(p.area||'').toLowerCase().includes(searchTerm)||(p.subArea||'').toLowerCase().includes(searchTerm)||(p.city||'').toLowerCase().includes(searchTerm));
+    if(searchTerm){
+        filtered=filtered.filter(p=>
+            (p.title||'').toLowerCase().includes(searchTerm) ||
+            (p.description||'').toLowerCase().includes(searchTerm) ||
+            (p.area||'').toLowerCase().includes(searchTerm) ||
+            (p.subArea||'').toLowerCase().includes(searchTerm) ||
+            (p.city||'').toLowerCase().includes(searchTerm) ||
+            (p.profileCode||'').toLowerCase().includes(searchTerm) // Search by profile code
+        );
+    }
     if(!currentUser||currentUser.type!=='admin') filtered=filtered.filter(p=>p.status==='approved');
     displayProperties(filtered);
 }
@@ -1556,6 +1732,10 @@ function showPropertyDetails(id){
     if(p.amenities?.window==='yes')amenities.push('Window');
     if(p.amenities?.commonWashroom==='yes')amenities.push('Common Washroom');
     if(p.amenities?.fullClosed==='yes')amenities.push('Full Closed');
+    
+    const whatsappLink = p.contact?.whatsapp ? `https://wa.me/${p.contact.whatsapp.replace(/\D/g,'')}` : '#';
+    const phoneLink = p.contact?.phone ? `tel:${p.contact.phone.replace(/\D/g,'')}` : '#';
+    
     details.innerHTML=`
         <h2 class="modal-title">${p.title||''}</h2>
         <div class="modal-location"><i class="fas fa-map-marker-alt"></i> ${p.subArea?p.subArea+', ':''}${p.area}, ${p.city} | Code: ${p.profileCode}</div>
@@ -1572,6 +1752,13 @@ function showPropertyDetails(id){
         <div class="modal-actions">
             <button class="btn-share" onclick="shareProperty(${p.id})"><i class="fas fa-share-alt"></i> Share</button>
             <button class="btn-download" onclick="downloadPropertyPDF(${p.id})"><i class="fas fa-download"></i> Download PDF</button>
+        </div>
+        <div style="margin-top:20px;padding:15px;background:#f8f9fa;border-radius:10px;">
+            <h4 style="color:var(--primary);margin-bottom:10px;">Contact</h4>
+            <div style="display:flex;gap:15px;flex-wrap:wrap;">
+                <a href="${whatsappLink}" target="_blank" style="text-decoration:none;color:#25d366;display:flex;align-items:center;gap:5px;"><i class="fab fa-whatsapp fa-2x"></i> ${p.contact?.whatsapp||'—'}</a>
+                <a href="${phoneLink}" style="text-decoration:none;color:#333;display:flex;align-items:center;gap:5px;"><i class="fas fa-phone-alt fa-2x"></i> ${p.contact?.phone||'—'}</a>
+            </div>
         </div>`;
     modal.classList.add('active');
 }
@@ -1870,8 +2057,6 @@ async function buildSharePdf(p){
         return doc.output('blob');
     }catch(e){ return null; }
 }
-
-
 
 // ===== PDF DOWNLOAD - HAR IMAGE ALAG ALAG (EK PAGE PAR 2 IMAGES) =====
 async function downloadPropertyPDF(id){
